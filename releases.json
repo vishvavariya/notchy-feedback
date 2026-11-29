@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-11-29T09:36:46Z",
+  "generatedAt": "2026-11-29T13:46:24Z",
   "latest": {
-    "version": "2.0.15",
-    "build": 315,
+    "version": "2.0.16",
+    "build": 316,
     "date": "2026-11-29"
   },
   "releases": [
+    {
+      "version": "2.0.16",
+      "build": 316,
+      "date": "2026-11-29",
+      "summary": "Hide the Notch works with the built-in macOS wallpapers, plus fixes for rare freezes.",
+      "highlights": [
+        "Hide the Notch — now works with the built-in macOS wallpapers",
+        "Minor fixes and refinements — no more rare multi-second freezes when the panel resizes or when you save your password in Face Unlock setup, plus updated components"
+      ]
+    },
     {
       "version": "2.0.15",
       "build": 315,
