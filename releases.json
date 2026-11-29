@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-11-24T19:35:01Z",
+  "generatedAt": "2026-11-29T09:36:46Z",
   "latest": {
-    "version": "2.0.14",
-    "build": 314,
-    "date": "2026-11-24"
+    "version": "2.0.15",
+    "build": 315,
+    "date": "2026-11-29"
   },
   "releases": [
+    {
+      "version": "2.0.15",
+      "build": 315,
+      "date": "2026-11-29",
+      "summary": "Rich text in Notes, lyrics centered under the notch, a Lock Screen clock depth effect, and Face Unlock on a key press.",
+      "highlights": [
+        "Notes — bold, italic, underline, titles and headings that save back to Apple Notes, checklists and lists from a format bar, and the list and note slide side by side",
+        "Now Playing — lyrics centered under the notch, a clock depth effect behind the album art on the Lock Screen, lyrics and Up Next buttons there, and the mini player opens with one click",
+        "Face Unlock and notifications — start a scan with the space bar or a tap of Shift, and Notchy Only now also replaces Messages notifications set to Alerts",
+        "Shelf, command palette and more — a grid on taller panels, how much each compress saved, recent items as chips in ⌘K, tabs that can float below the panel, and fixes for rare freezes on Intel Macs"
+      ]
+    },
     {
       "version": "2.0.14",
       "build": 314,
