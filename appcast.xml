@@ -6,6 +6,33 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.15</title>
+      <sparkle:version>315</sparkle:version>
+      <sparkle:shortVersionString>2.0.15</sparkle:shortVersionString>
+      <description><![CDATA[<p>Rich text in Notes, lyrics centered under the notch, a Lock Screen clock depth effect, and Face Unlock on a key press.</p><ul><li>Notes — bold, italic, underline, titles and headings that save back to Apple Notes, checklists and lists from a format bar, and the list and note slide side by side</li><li>Now Playing — lyrics centered under the notch, a clock depth effect behind the album art on the Lock Screen, lyrics and Up Next buttons there, and the mini player opens with one click</li><li>Face Unlock and notifications — start a scan with the space bar or a tap of Shift, and Notchy Only now also replaces Messages notifications set to Alerts</li><li>Shelf, command palette and more — a grid on taller panels, how much each compress saved, recent items as chips in ⌘K, tabs that can float below the panel, and fixes for rare freezes on Intel Macs</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 09:36:46 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.15.zip"
+        sparkle:edSignature="xThYfiKlMgOoJ/Bz+rlzQo/Eh8n6+prbR9cs1vT0ypnMdvkBlbwS2Vw2l9zbURiVogCvaTbOh5d1t8lU+NiuAg=="
+        length="163758941"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.15-from-314.delta"
+          sparkle:deltaFrom="314"
+          sparkle:edSignature="OacVYwvgVpj6uAgjruEHW37c8lJoIvLapRS+BxixGteHCznizbem9txOPiwoO+N7a9u44KFbKtAL11SeZKlEDQ=="
+          length="44695618"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.15-from-312.delta"
+          sparkle:deltaFrom="312"
+          sparkle:edSignature="iXWFwVA37fnEc8DSUplhTD3GLWQOW9fhKwpLSyL20fy2E4I0NB3+sjLuufGjb8eFtyW4DPPD92POlQ0RchAtBQ=="
+          length="53826418"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.14</title>
       <sparkle:version>314</sparkle:version>
       <sparkle:shortVersionString>2.0.14</sparkle:shortVersionString>
@@ -137,23 +164,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.10</title>
-      <sparkle:version>310</sparkle:version>
-      <sparkle:shortVersionString>2.0.10</sparkle:shortVersionString>
-      <description><![CDATA[<p>Richer battery alerts, a smarter message banner, and Shortcuts progress.</p><ul><li>Battery alerts — Low Battery and Fully Charged show the level, how long is left and what to do</li><li>Message banners — click to open the conversation, with Reply beside it</li><li>Shortcuts progress — Show Progress in Notchy puts a live progress ring in the notch for any shortcut or script</li><li>Minor fixes and refinements — installing a downloaded update, Voice Memos, timers, Now Playing, Bluetooth audio and lock screen</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Wed, 11 Nov 2026 16:21:19 +0000</pubDate>
-      <sparkle:criticalUpdate></sparkle:criticalUpdate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy.dev/updates/Notchy-2.0.10.zip"
-        sparkle:edSignature="dqlreC/P06orVN+NX62eesO8oC9iIfYN5LJLZQ5tSvkOpRxalHplxGyGxr6VE5FfLkYnWM6KIJQPxNWKjFYGAA=="
-        length="154327704"
-        type="application/octet-stream" />
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: +RnRMkmNPZE37vZTZBx4WcWO5RGJ+NjdM/qFGv75xaJq0wi2vZSrkow7hptpw0WLdueQHJq5GOC5EMcw5RIxAg==
-length: 11837
+edSignature: GxiDpKAT8+sO7ReIQrpRRNIxeMYKNcxM/xk6newgDUlJ27px8WAtFP5PFh2KSklj2MtFt7VrWYGzGUaj7tlhDQ==
+length: 12877
 -->
