@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-11-29T13:46:24Z",
+  "generatedAt": "2026-11-29T16:10:13Z",
   "latest": {
-    "version": "2.0.16",
-    "build": 316,
+    "version": "2.0.17",
+    "build": 317,
     "date": "2026-11-29"
   },
   "releases": [
+    {
+      "version": "2.0.17",
+      "build": 317,
+      "date": "2026-11-29",
+      "summary": "Hide the Notch now works with every wallpaper, including dynamic and aerial ones.",
+      "highlights": [
+        "Hide the Notch — works with every wallpaper, including dynamic and aerial ones, and turning it off brings your picture back"
+      ]
+    },
     {
       "version": "2.0.16",
       "build": 316,
