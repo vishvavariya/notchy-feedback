@@ -6,6 +6,33 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.18</title>
+      <sparkle:version>318</sparkle:version>
+      <sparkle:shortVersionString>2.0.18</sparkle:shortVersionString>
+      <description><![CDATA[<p>Lyrics right on time, the whole album cover on the Lock Screen, and a sharper timer.</p><ul><li>Now Playing — lyrics land right on time, Spotify included, and every word of a line lights up on the Lock Screen</li><li>Lock Screen — Album Art can show the whole cover instead of filling the screen</li><li>Timer — hover it beside the notch for the exact time left, and its dial sits centered when it shares the notch</li><li>Minor fixes and refinements — no more brief hitch when an animated album cover starts</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Mon, 30 Nov 2026 10:13:59 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.18.zip"
+        sparkle:edSignature="kp0vLAlxO0ekS7/vMpU1rI5b2vE0CfgHtxaCUWwnHBaZliayNFDhGdcZi86NJIdq5Z3/QLTuDsqIxkH9cVG+DA=="
+        length="163839599"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.18-from-317.delta"
+          sparkle:deltaFrom="317"
+          sparkle:edSignature="HfKcmapVba90EUcrBbXTDitLu+QizTiVV5XuXaTfFaIhfn60b4qQ0ZL9mo3Eh9v53Zjopp00k5O0oGvvBOWMBw=="
+          length="40460958"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.18-from-315.delta"
+          sparkle:deltaFrom="315"
+          sparkle:edSignature="ZeVBxn0p7HH5a1IDCQ+conW3X2pBpo0FQn46EfBtZhht+L8yv1FfdbHKv/nrb3+5CXb7HCLFgcpCG6hcUYfmDg=="
+          length="42209678"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.17</title>
       <sparkle:version>317</sparkle:version>
       <sparkle:shortVersionString>2.0.17</sparkle:shortVersionString>
@@ -131,42 +158,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.13</title>
-      <sparkle:version>313</sparkle:version>
-      <sparkle:shortVersionString>2.0.13</sparkle:shortVersionString>
-      <description><![CDATA[<p>A smarter command palette, an Apple-style player, a much fuller shelf and new ways to capture your screen.</p><ul><li>Command palette — open apps, System Settings panes and system commands, convert times between cities and work out tips, with inline completion and ⌘K actions</li><li>Now Playing — a compact Apple-style player, Up Next you can play from, queue, output and lyrics drawers, AirPlay speakers, a Control Center–style app mixer and Kaset support</li><li>Shelf and clipboard — drop wells in the notch, Rename and New Folder with Selection, expand any archive, compress PDFs and videos, AirDrop and LocalSend arrivals, watched folders and a clipboard strip above the Dock</li><li>Capture and more — Element Capture, Capture Text, auto-zoom recordings, dictation at the cursor, a window switcher, Home in the menu bar with Storage, Obsidian, Things and Sales cards, gift a license, and many refinements</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Mon, 23 Nov 2026 21:03:57 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.13.zip"
-        sparkle:edSignature="9GV1ebt3dzD7RY7unXrdMZSWvm1Jzc8xEHpbsCWAi7WSMUqbdufnLX4x+XZ4jOH1IMsls/4yyy1g7WYX/Z7LCg=="
-        length="162471144"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.13-from-312.delta"
-          sparkle:deltaFrom="312"
-          sparkle:edSignature="IgKWmE3WuBfNSdF75nD3Y6M0koRXUe9e+eS38X1IHi2yNbS5P+wueDZnwPeisnJqPx9paN6hUXpWauhQP6jBBA=="
-          length="51815282"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.13-from-311.delta"
-          sparkle:deltaFrom="311"
-          sparkle:edSignature="86DR6ICj8Yt2swuoE1L0ZDouMtEqjTR8srjvKFM9A4HcmPKTtwWAPOvPuYtWBCwQNlYhj7RHoV9sku59IY9fBA=="
-          length="52239618"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.13-from-310.delta"
-          sparkle:deltaFrom="310"
-          sparkle:edSignature="leprJhMIOvYjN13kTLc24k2MJBkw+S+xLbU4xyzOtVCsiwu4H6lSlbsL3sHK8HCb3HYgzgBfVedK2KFaD5UhBg=="
-          length="52786250"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: /cudZ1h6q88BH+ZpfTXz1pNwDrUun7Q6rKfrLLlz45YuGCIqYz7CwuCrnyiJf/VNMZ5Ev2lK1MYi4SYiv75KAA==
-length: 12067
+edSignature: /RqLDUWu0k3z4qgxfTdTLNVxj5hLo9fCNiRWcsxr/XyrDXRi/mToQl4bJJuLP6XzZAepbLbSRxIY622I1zmBDA==
+length: 11318
 -->
