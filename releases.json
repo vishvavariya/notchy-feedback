@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-11-30T10:13:59Z",
+  "generatedAt": "2026-12-01T00:40:15Z",
   "latest": {
-    "version": "2.0.18",
-    "build": 318,
-    "date": "2026-11-30"
+    "version": "2.0.19",
+    "build": 319,
+    "date": "2026-12-01"
   },
   "releases": [
+    {
+      "version": "2.0.19",
+      "build": 319,
+      "date": "2026-12-01",
+      "summary": "Folders on Home, Quick Settings tiles in three sizes, audio replies in Messages, and new ways for AirDrop files to arrive.",
+      "highlights": [
+        "Home — drop one card on another to make a folder, rename it and drag cards back out, and list cards fill a bigger card",
+        "Quick Settings — tiles come in Small, Wide and Large, with a gallery to add more",
+        "Messages — record an audio reply and send it right from the notch",
+        "Minor fixes and refinements — choose how AirDrop files fly in, Focus and camera status beside the notch, Always Show apps in the menu bar, Shottr and CleanShot X screenshots on the shelf, and AirPods volume changes in the notch"
+      ]
+    },
     {
       "version": "2.0.18",
       "build": 318,
