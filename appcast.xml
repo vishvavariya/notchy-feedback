@@ -6,6 +6,27 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.19</title>
+      <sparkle:version>319</sparkle:version>
+      <sparkle:shortVersionString>2.0.19</sparkle:shortVersionString>
+      <description><![CDATA[<p>Folders on Home, Quick Settings tiles in three sizes, audio replies in Messages, and new ways for AirDrop files to arrive.</p><ul><li>Home — drop one card on another to make a folder, rename it and drag cards back out, and list cards fill a bigger card</li><li>Quick Settings — tiles come in Small, Wide and Large, with a gallery to add more</li><li>Messages — record an audio reply and send it right from the notch</li><li>Minor fixes and refinements — choose how AirDrop files fly in, Focus and camera status beside the notch, Always Show apps in the menu bar, Shottr and CleanShot X screenshots on the shelf, and AirPods volume changes in the notch</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:40:14 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.19.zip"
+        sparkle:edSignature="MDg3Rt6mNaTykIDNAhidlhF5voHhpmyHrWP/VzcnzCZKYNjdWUyAgZSC/X+LHiyFPrKTmnqPLxrXsyEuKWJ/CQ=="
+        length="164936206"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.19-from-318.delta"
+          sparkle:deltaFrom="318"
+          sparkle:edSignature="oDsHVf+DLQY4sezv7prfdr7EapvYZPB7RaO+4BrEk1Rxpr4jAjRHu0E1CplYr9388UVz1KdL6v5HdhPCBOjmCQ=="
+          length="45321542"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.18</title>
       <sparkle:version>318</sparkle:version>
       <sparkle:shortVersionString>2.0.18</sparkle:shortVersionString>
@@ -125,42 +146,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.14</title>
-      <sparkle:version>314</sparkle:version>
-      <sparkle:shortVersionString>2.0.14</sparkle:shortVersionString>
-      <description><![CDATA[<p>Quick actions on Home cards, export and print for Notes, and Settings that feel more like macOS.</p><ul><li>Home — add a reminder, task or event right from its card, AirDrop everything on the shelf, add world clock cities and start a new Obsidian note</li><li>Notes — export a note as a PDF, Word document, rich text or plain text, or print it with ⌘P</li><li>Now Playing and Face Unlock — the player fills the larger panel sizes, and Face Unlock lets you pick its camera and gets ready faster after your Mac wakes</li><li>Minor fixes and refinements — native segmented controls in Settings, Empty Trash asks inside the panel, an untouched reply field closes on its own, smoother sliders on Intel Macs and weather times that follow daylight saving</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Tue, 24 Nov 2026 19:35:00 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.14.zip"
-        sparkle:edSignature="c7oxcZVifz2Gb3HYsSHuHG4Fqr1vGzJVy3TvZUnUgHu4XBhqa2lBrmMpZdONo4YBUlX1bHEvisklj36TCQyzAQ=="
-        length="162678038"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.14-from-313.delta"
-          sparkle:deltaFrom="313"
-          sparkle:edSignature="KRGhVnhPE0LEpzbGRaArcxxEmWdhf39UOLn2z1fxOFLoO7FI964x6BOHuk57kCjioW1VHpHS1U04JSkgZjWSBA=="
-          length="42807102"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.14-from-312.delta"
-          sparkle:deltaFrom="312"
-          sparkle:edSignature="Ngtfl6ri9MbaUPyI4+QLDQw5l5kTHt8EfxeM3LxFBeCxUAzgx18R93bnHUNou2J4pUaoleC3CjqVoYQEexbzCA=="
-          length="52350410"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.14-from-311.delta"
-          sparkle:deltaFrom="311"
-          sparkle:edSignature="/gRbANXxFeS7xqqvyAH5uhNXu1DsMz/A55qASYPMxk3iDD2/BBqdEaopEr7cT1h99+KNGNbpjYbAty4pGU3RBQ=="
-          length="52818274"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: /RqLDUWu0k3z4qgxfTdTLNVxj5hLo9fCNiRWcsxr/XyrDXRi/mToQl4bJJuLP6XzZAepbLbSRxIY622I1zmBDA==
-length: 11318
+edSignature: bmgP+NEmI/c0C32iTcdVXvDsGRrok1a9JAg1lEb+vCRbKjcNpUYlToX5umFiZZnuNiBq5yRCZ1XpndtkakDNDQ==
+length: 10536
 -->
