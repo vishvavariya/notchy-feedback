@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-03T11:24:44Z",
+  "generatedAt": "2026-12-03T17:46:50Z",
   "latest": {
-    "version": "2.0.20",
-    "build": 320,
+    "version": "2.0.21",
+    "build": 321,
     "date": "2026-12-03"
   },
   "releases": [
+    {
+      "version": "2.0.21",
+      "build": 321,
+      "date": "2026-12-03",
+      "summary": "Pictures in message notifications, a voice orb for dictation, and smoother file conversions on the shelf.",
+      "highlights": [
+        "Messages — photos people send show beside the message in the notch and in Notification History",
+        "Dictation — a voice orb that swells as you speak, and the pill can be dragged off the words you're writing",
+        "Shelf — a converted file appears once the original has gone, so the two never overlap",
+        "Minor fixes and refinements — a clearer message when a license key can't be read, and stronger checks that your copy of Notchy is genuine"
+      ]
+    },
     {
       "version": "2.0.20",
       "build": 320,
