@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-01T00:40:15Z",
+  "generatedAt": "2026-12-03T11:24:44Z",
   "latest": {
-    "version": "2.0.19",
-    "build": 319,
-    "date": "2026-12-01"
+    "version": "2.0.20",
+    "build": 320,
+    "date": "2026-12-03"
   },
   "releases": [
+    {
+      "version": "2.0.20",
+      "build": 320,
+      "date": "2026-12-03",
+      "summary": "A steadier call timer, the Face Unlock key on the Lock Screen, @List reminders, and clipboard history that keeps saving.",
+      "highlights": [
+        "Calls — the call timer keeps showing its seconds past ten minutes",
+        "Face Unlock — the scan key works on the Lock Screen, even on a dark display or with a quick Shift tap",
+        "Reminders and Pomodoro — add to a list with @List from quick capture, and add 5 minutes to a running Pomodoro",
+        "Minor fixes and refinements — clipboard history keeps saving after a problem reading it, Focus shows beside the notch without Full Disk Access, Settings › About says when an update is ready to install, fixes for rare crashes with popovers, dropped photos, and keyboard shortcuts, and fewer freezes on older Macs"
+      ]
+    },
     {
       "version": "2.0.19",
       "build": 319,
