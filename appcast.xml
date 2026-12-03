@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.21</title>
+      <sparkle:version>321</sparkle:version>
+      <sparkle:shortVersionString>2.0.21</sparkle:shortVersionString>
+      <description><![CDATA[<p>Pictures in message notifications, a voice orb for dictation, and smoother file conversions on the shelf.</p><ul><li>Messages — photos people send show beside the message in the notch and in Notification History</li><li>Dictation — a voice orb that swells as you speak, and the pill can be dragged off the words you&#x27;re writing</li><li>Shelf — a converted file appears once the original has gone, so the two never overlap</li><li>Minor fixes and refinements — a clearer message when a license key can&#x27;t be read, and stronger checks that your copy of Notchy is genuine</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Thu, 03 Dec 2026 17:46:50 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.21.zip"
+        sparkle:edSignature="ODOXghQJHggmQr1l4XewFIUY4C4LsOlpKGVS6EpNg5RqIGbyGFRKJb0Iz9fOvUh/DN4xwUTyCVfzNvbNEljuDg=="
+        length="165270639"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.21-from-320.delta"
+          sparkle:deltaFrom="320"
+          sparkle:edSignature="+15vKB0zl05Kk8lHN/RDFnu/qKjZQdwj3pkI2srD8AXVxAr7Lu2t581waObKlgZpuC9YFPx6UiTrO1WNc7ZFCQ=="
+          length="31842178"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.21-from-319.delta"
+          sparkle:deltaFrom="319"
+          sparkle:edSignature="/51Tx8jFYvEQBPQ/I4pEBWOHGz47k6nY68rap6SPq2fNWhINBLFBdo7xYin5JTMeiMX2LJwecIBRj4/GJ212DA=="
+          length="44059290"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.21-from-318.delta"
+          sparkle:deltaFrom="318"
+          sparkle:edSignature="UXCgiPJeaihzwG3FgW/DmvOUI3I+dmI7GyfVNyNC8vCrjAeqEtfjZcRIX7nc+IlyUa1b94gzOmJMOuMojWN7DA=="
+          length="46649186"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.20</title>
       <sparkle:version>320</sparkle:version>
       <sparkle:shortVersionString>2.0.20</sparkle:shortVersionString>
@@ -113,42 +146,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.16</title>
-      <sparkle:version>316</sparkle:version>
-      <sparkle:shortVersionString>2.0.16</sparkle:shortVersionString>
-      <description><![CDATA[<p>Hide the Notch works with the built-in macOS wallpapers, plus fixes for rare freezes.</p><ul><li>Hide the Notch — now works with the built-in macOS wallpapers</li><li>Minor fixes and refinements — no more rare multi-second freezes when the panel resizes or when you save your password in Face Unlock setup, plus updated components</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Sun, 29 Nov 2026 13:46:23 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.16.zip"
-        sparkle:edSignature="mncHbco+53ZKFigs1V0gGE11ULMc5+/fAWsZfvRfgfjPU1quylsgzJI3/8I+ku26d5RC0K/oKFiwAAKRxG62Cw=="
-        length="163790732"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.16-from-315.delta"
-          sparkle:deltaFrom="315"
-          sparkle:edSignature="b7MnOxY6SDniEJO9xtMzaeR9ol0b4/9WYYblZftynJ48AiMLyxsYS9D7DlKCML+rAgutbc4eyNgv8FqG2VbvAQ=="
-          length="10834150"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.16-from-314.delta"
-          sparkle:deltaFrom="314"
-          sparkle:edSignature="deeUp8ZPpRf686mPGVypdjxcGrkUhWazHpVizTZu1eUpSWfoR8RUiXo/wM0agu2habo2KqyCxuDXJbKMS3K3Cg=="
-          length="45805398"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.16-from-313.delta"
-          sparkle:deltaFrom="313"
-          sparkle:edSignature="uN7qV5dlEboTqqR743co5gqRJAwqv9kyOp9qrC0q9pcbBGrlHHLIxV8XGTrar3kVWy46b4/MzDKXqGFoiPrHBA=="
-          length="46513614"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 8QO2kfDv4wvIW8lkV6ZL72YVMJ4i8z+MaJYxvtwAKLJjKuVr6df0VFhkbE0zh5tr4XvWQxbpAwNNi+TU6vPkCg==
-length: 10429
+edSignature: NcwtpNX9klOnV81Q+MYxmWgYrmGyRZ7Dj7KGtnk5AECCIuRdSCny1lvneXTQe3jA5umFnRqAZH/vmHzERCRrCg==
+length: 10679
 -->
