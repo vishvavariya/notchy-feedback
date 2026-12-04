@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.23</title>
+      <sparkle:version>323</sparkle:version>
+      <sparkle:shortVersionString>2.0.23</sparkle:shortVersionString>
+      <description><![CDATA[<p>Under-the-hood reliability refinements.</p><ul><li>Minor fixes and refinements</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 21:48:01 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.23.zip"
+        sparkle:edSignature="YzAZvJb4Y7AHgtHe0CZLwzsyQRv/nvQIZ4nSkYL7Czo/kMGTTrdDH6qajav6c2UcJZ/x89QprTJhJaAxdQFiDQ=="
+        length="165297045"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.23-from-322.delta"
+          sparkle:deltaFrom="322"
+          sparkle:edSignature="QUSuF49nvFduoKKJ9ed17T8OzDL7vbYq1kj/2vDOyML/vDdLPkZAPfnddo7jCIJK7Jswfz2eGesO+F/VmyBACg=="
+          length="9105286"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.23-from-321.delta"
+          sparkle:deltaFrom="321"
+          sparkle:edSignature="PPaFumfoQ0TIsbyvETjG859fucRavq7IcmPjxklQE+E2MbB+7oX/pPxurHC59AASPUuRXbow3N4/LtCu4eyjAQ=="
+          length="9417710"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.23-from-320.delta"
+          sparkle:deltaFrom="320"
+          sparkle:edSignature="pOr6fsLrOS1nWxNcUJ9efFvQxO7gjJ0cl3Ob+8kls6n6ljkcYeejY7ULHT2wIZC7R/YKiVbandUWAP27uOhQDw=="
+          length="32350770"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.22</title>
       <sparkle:version>322</sparkle:version>
       <sparkle:shortVersionString>2.0.22</sparkle:shortVersionString>
@@ -120,35 +153,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.18</title>
-      <sparkle:version>318</sparkle:version>
-      <sparkle:shortVersionString>2.0.18</sparkle:shortVersionString>
-      <description><![CDATA[<p>Lyrics right on time, the whole album cover on the Lock Screen, and a sharper timer.</p><ul><li>Now Playing — lyrics land right on time, Spotify included, and every word of a line lights up on the Lock Screen</li><li>Lock Screen — Album Art can show the whole cover instead of filling the screen</li><li>Timer — hover it beside the notch for the exact time left, and its dial sits centered when it shares the notch</li><li>Minor fixes and refinements — no more brief hitch when an animated album cover starts</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Mon, 30 Nov 2026 10:13:59 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.18.zip"
-        sparkle:edSignature="kp0vLAlxO0ekS7/vMpU1rI5b2vE0CfgHtxaCUWwnHBaZliayNFDhGdcZi86NJIdq5Z3/QLTuDsqIxkH9cVG+DA=="
-        length="163839599"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.18-from-317.delta"
-          sparkle:deltaFrom="317"
-          sparkle:edSignature="HfKcmapVba90EUcrBbXTDitLu+QizTiVV5XuXaTfFaIhfn60b4qQ0ZL9mo3Eh9v53Zjopp00k5O0oGvvBOWMBw=="
-          length="40460958"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.18-from-315.delta"
-          sparkle:deltaFrom="315"
-          sparkle:edSignature="ZeVBxn0p7HH5a1IDCQ+conW3X2pBpo0FQn46EfBtZhht+L8yv1FfdbHKv/nrb3+5CXb7HCLFgcpCG6hcUYfmDg=="
-          length="42209678"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
-</rss><!-- sparkle-signatures:
-edSignature: v8jts8BEmhyns1rlmvt7r+Z4h2Vx9ebwXJ71BYa6Y9fdQAU8Uw4mOpWZT4ElVhvOkUQLyoDDNk6RW3okDH8bBA==
-length: 10745
+</rss>
+<!-- sparkle-signatures:
+edSignature: MH0/VJZVDowqE72b5AIV3muazDFXvBrT+079w19lA69DnDD7zwXY5hbnzTO6tg0DH2eplKWX6XSnRxfbj2G2Ag==
+length: 10648
 -->
