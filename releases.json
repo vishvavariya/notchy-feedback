@@ -1,11 +1,21 @@
 {
-  "generatedAt": "2026-12-03T17:46:50Z",
+  "generatedAt": "2026-12-04T16:04:03Z",
   "latest": {
-    "version": "2.0.21",
-    "build": 321,
-    "date": "2026-12-03"
+    "version": "2.0.22",
+    "build": 322,
+    "date": "2026-12-04"
   },
   "releases": [
+    {
+      "version": "2.0.22",
+      "build": 322,
+      "date": "2026-12-04",
+      "summary": "Stronger protection for your license, plus under-the-hood refinements.",
+      "highlights": [
+        "Security — tougher checks that your copy of Notchy is genuine; a modified copy can no longer pose as licensed",
+        "Minor fixes and refinements"
+      ]
+    },
     {
       "version": "2.0.21",
       "build": 321,
