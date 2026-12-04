@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.22</title>
+      <sparkle:version>322</sparkle:version>
+      <sparkle:shortVersionString>2.0.22</sparkle:shortVersionString>
+      <description><![CDATA[<p>Stronger protection for your license, plus under-the-hood refinements.</p><ul><li>Security — tougher checks that your copy of Notchy is genuine; a modified copy can no longer pose as licensed</li><li>Minor fixes and refinements</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 16:04:02 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.22.zip"
+        sparkle:edSignature="BX8L2BOENI+GZ0RNA4fmyUd/EyHR3azotR295MH3i+QZla3IHtZFZ4hOIy6R6fbKO3pM2wWf8SxfHrh5848yDA=="
+        length="165269834"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.22-from-321.delta"
+          sparkle:deltaFrom="321"
+          sparkle:edSignature="amFGMAdzbaGEWQUGH86rS1GIdIUQ6blwcWDYp1P1zFiDahdA2qi8WtuSqmaUmLYtuchCUu5zQ1YTq7MUVVFLDQ=="
+          length="7505518"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.22-from-320.delta"
+          sparkle:deltaFrom="320"
+          sparkle:edSignature="1sfCKwVKnn4YVR0E3323iaJX4458CPMOzcFXaFcLtSBZVgf0VF6B+ru4+HJHfJuLLjGNso81z88NygSvg9LICQ=="
+          length="32117698"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.22-from-319.delta"
+          sparkle:deltaFrom="319"
+          sparkle:edSignature="ohQvDgrM1t3j5jU+i5GVyTM55UAqaxTfcjalzRGfCkO2UNrJdFzT0OfH8aWSZfA3jBnxJPHvH+TQ05Nbe33dCw=="
+          length="44123990"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.21</title>
       <sparkle:version>321</sparkle:version>
       <sparkle:shortVersionString>2.0.21</sparkle:shortVersionString>
@@ -113,42 +146,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.17</title>
-      <sparkle:version>317</sparkle:version>
-      <sparkle:shortVersionString>2.0.17</sparkle:shortVersionString>
-      <description><![CDATA[<p>Hide the Notch now works with every wallpaper, including dynamic and aerial ones.</p><ul><li>Hide the Notch — works with every wallpaper, including dynamic and aerial ones, and turning it off brings your picture back</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Sun, 29 Nov 2026 16:10:12 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.17.zip"
-        sparkle:edSignature="7HwUz7f+eqyhZ5mV1JAX+dQQ/h1Sxy5XcoBZnllwN1Cotlxa9SD1BNqYCylLDZU7dwEhPi6N5X0lGyQWV0VhDg=="
-        length="163789417"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.17-from-316.delta"
-          sparkle:deltaFrom="316"
-          sparkle:edSignature="lN9rMVhzRbJg5H0wrq2rVMEyeMPPLf1khq+sGDdo57A1ByCueIs2W4TUh7CeRuX/+0wMPpOBcpybpBVQCMK6CQ=="
-          length="7677394"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.17-from-315.delta"
-          sparkle:deltaFrom="315"
-          sparkle:edSignature="KkMiQcudFf+N6EDrslNP+mcOpbRxpiIv2qLXQGjF6tuv9nAE20Vv7I3wEk+xPndPWttUCE2+Aus7feVyJHcLBw=="
-          length="10865466"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.17-from-314.delta"
-          sparkle:deltaFrom="314"
-          sparkle:edSignature="q9SvfQXgdH75mAeagAO4ZRLSfOP9MLDD54TaITnUdk35EjDgpUUeE2FyW08L1XzTHk66wVUl31eq4kgXWFnSBw=="
-          length="45783850"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: NcwtpNX9klOnV81Q+MYxmWgYrmGyRZ7Dj7KGtnk5AECCIuRdSCny1lvneXTQe3jA5umFnRqAZH/vmHzERCRrCg==
-length: 10679
+edSignature: LHZrTiOrWBuT5703GXqO1/S/pSQg5dMmy+ca+FSha6A/ReWd25L+iUfDsasSbHFLe66B16ZDMxvil7UZBQ7jDQ==
+length: 10690
 -->
