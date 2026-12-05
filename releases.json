@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-04T21:48:02Z",
+  "generatedAt": "2026-12-05T21:45:03Z",
   "latest": {
-    "version": "2.0.23",
-    "build": 323,
-    "date": "2026-12-04"
+    "version": "2.0.24",
+    "build": 324,
+    "date": "2026-12-05"
   },
   "releases": [
+    {
+      "version": "2.0.24",
+      "build": 324,
+      "date": "2026-12-05",
+      "summary": "Quick Actions you choose, Face Unlock that keeps working, battery alerts like iPhone's, and a tidier Settings.",
+      "highlights": [
+        "Home — choose, reorder and add Quick Actions, including links and Shortcuts; the Screenshot button can use Shottr or CleanShot X",
+        "Face Unlock — recognises you more often, keeps your face after updates and password changes, with a sharp notch animation at your display's full resolution",
+        "Battery — the charging bolt, time until full, a radar pulse at Low Battery, a grey battery when charging is paused, and a glow around the battery, as on iPhone",
+        "Minor fixes and refinements — keep Apple's menu bar icons like Focus in view, choose whether a meeting shows its time left, no macOS banner when Notchy switches Focus, Trackpad Edge Sliders that ignore resting palms, fewer freezes, and stronger checks that your copy of Notchy is genuine"
+      ]
+    },
     {
       "version": "2.0.23",
       "build": 323,
