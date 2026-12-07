@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-05T21:45:03Z",
+  "generatedAt": "2026-12-07T17:35:44Z",
   "latest": {
-    "version": "2.0.24",
-    "build": 324,
-    "date": "2026-12-05"
+    "version": "2.0.25",
+    "build": 325,
+    "date": "2026-12-07"
   },
   "releases": [
+    {
+      "version": "2.0.25",
+      "build": 325,
+      "date": "2026-12-07",
+      "summary": "A Notifications card on Home, banners you can still answer, and steadier Trackpad Edge Sliders.",
+      "highlights": [
+        "Home — a Notifications card shows your newest notifications; click one to open it",
+        "Notifications — AirDrop's Accept and Decline, a hotspot's Join and other banners with their own buttons stay on screen until you answer",
+        "Minor fixes and refinements — smoother island splits and swipes, the volume HUD no longer animates twice with AirPods, the pointer holds still while you use Trackpad Edge Sliders, fewer freezes when dragging files and in Mission Control, and stronger checks that your copy of Notchy is genuine"
+      ]
+    },
     {
       "version": "2.0.24",
       "build": 324,
