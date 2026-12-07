@@ -6,6 +6,40 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.25</title>
+      <sparkle:version>325</sparkle:version>
+      <sparkle:shortVersionString>2.0.25</sparkle:shortVersionString>
+      <description><![CDATA[<p>A Notifications card on Home, banners you can still answer, and steadier Trackpad Edge Sliders.</p><ul><li>Home — a Notifications card shows your newest notifications; click one to open it</li><li>Notifications — AirDrop&#x27;s Accept and Decline, a hotspot&#x27;s Join and other banners with their own buttons stay on screen until you answer</li><li>Minor fixes and refinements — smoother island splits and swipes, the volume HUD no longer animates twice with AirPods, the pointer holds still while you use Trackpad Edge Sliders, fewer freezes when dragging files and in Mission Control, and stronger checks that your copy of Notchy is genuine</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Mon, 07 Dec 2026 17:35:43 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.25.zip"
+        sparkle:edSignature="w8WIx77IBMmfafkCLKP/Owogx2TXnWZqHHot4QfPm5wk5uvZzigyHMH0GqbXNcmWS7yBArY6RGNzOxuW+PKkBw=="
+        length="165629739"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.25-from-324.delta"
+          sparkle:deltaFrom="324"
+          sparkle:edSignature="YXPi96bjqRd7hgxCnyNUA2JujQjs+XpMESYRH1ovhTbghBMdF6VqqgPyljKodOnaRkS8C0yldjN6H2pIMYvLCQ=="
+          length="38382370"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.25-from-323.delta"
+          sparkle:deltaFrom="323"
+          sparkle:edSignature="Q3bmh8ngRk0tWc7KNaq8vyiQQNTOViUU1YNQfeUu+3Glgnu/VkExluqcNOSIDPbgZg60QOY0hE5SeZ7iL2OODA=="
+          length="46037682"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.25-from-322.delta"
+          sparkle:deltaFrom="322"
+          sparkle:edSignature="akm0/KJyoL6usO6Ltr168Y8RWqQiU/1O8LLziC7uz4ipTEvJPi58EwOrgFSPW0xx1WV+DaWwXP1vGuIoTq6rCg=="
+          length="46207266"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.24</title>
       <sparkle:version>324</sparkle:version>
       <sparkle:shortVersionString>2.0.24</sparkle:shortVersionString>
@@ -138,36 +172,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.20</title>
-      <sparkle:version>320</sparkle:version>
-      <sparkle:shortVersionString>2.0.20</sparkle:shortVersionString>
-      <description><![CDATA[<p>A steadier call timer, the Face Unlock key on the Lock Screen, @List reminders, and clipboard history that keeps saving.</p><ul><li>Calls — the call timer keeps showing its seconds past ten minutes</li><li>Face Unlock — the scan key works on the Lock Screen, even on a dark display or with a quick Shift tap</li><li>Reminders and Pomodoro — add to a list with @List from quick capture, and add 5 minutes to a running Pomodoro</li><li>Minor fixes and refinements — clipboard history keeps saving after a problem reading it, Focus shows beside the notch without Full Disk Access, Settings › About says when an update is ready to install, fixes for rare crashes with popovers, dropped photos, and keyboard shortcuts, and fewer freezes on older Macs</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Thu, 03 Dec 2026 11:24:43 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.20.zip"
-        sparkle:edSignature="7nxM/CjLY+mZigWZ2sqXjVdpPi2R86UPZ0LANa0I1RVKiiDqMzW097kAYr3OFSt30cis4TeuduDB3x1aQB+yBA=="
-        length="165162371"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.20-from-319.delta"
-          sparkle:deltaFrom="319"
-          sparkle:edSignature="u/pabIJnYnYVKHhRpSHlo7mCXZEGWVxrIsjQnynDuNJhaZlXNrX5aeb4j7F3VBP1O3MW0dTREltdL3Ko74X6Bw=="
-          length="43159814"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.20-from-318.delta"
-          sparkle:deltaFrom="318"
-          sparkle:edSignature="kipeEtL19xbbofQLI4dKHweKvGoKVn87QnzlSSQaHNgRmHKJKbQlnGMk81ycQzIlIKB/VwqOKOYVPWiFIbEoCA=="
-          length="46189110"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: A/p4A1PXsdT7K34uGQPuvTOXz8yXtNPMIQrjQ7q+B7MRNU4g9dTLrnTdNCHWFsiDFgBKKhO1kUwhQDrrT4pXAw==
-length: 11574
+edSignature: reOeKvfN1HRCsFpsTajqnUtgVs33txRfy/yAeEcvq52+ai+d6KzdHR3Q+fFPa9dRk6sHz7btCHbwu+ys+1MdAw==
+length: 11867
 -->
