@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-07T17:35:44Z",
+  "generatedAt": "2026-12-12T08:00:08Z",
   "latest": {
-    "version": "2.0.25",
-    "build": 325,
-    "date": "2026-12-07"
+    "version": "2.0.26",
+    "build": 326,
+    "date": "2026-12-12"
   },
   "releases": [
+    {
+      "version": "2.0.26",
+      "build": 326,
+      "date": "2026-12-12",
+      "summary": "Trackpad Edge Slider zones you can move and resize, a Sound Mixer inside the panel, and a Shelf that follows your pointer.",
+      "highlights": [
+        "Trackpad Edge Sliders — move and resize each edge's zone by dragging it on the trackpad in Settings",
+        "Now Playing — the Sound Mixer opens inside the panel, and opening Notchy while music plays or a timer runs takes you to it even with a Default Tab set",
+        "Shelf — the highlight follows your pointer, so the ••• menu always works on the file under it",
+        "Minor fixes and refinements — the eyedropper and screenshots no longer pick up the pointer trail, Notification Center stays open while menu bar icons are hidden, weather recovers after a busy server, update disk images eject reliably, fewer freezes when unlocking and hiding the pointer, and stronger checks that your copy of Notchy is genuine"
+      ]
+    },
     {
       "version": "2.0.25",
       "build": 325,
