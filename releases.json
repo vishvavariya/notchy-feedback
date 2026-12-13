@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-12T08:00:08Z",
+  "generatedAt": "2026-12-13T00:59:39Z",
   "latest": {
-    "version": "2.0.26",
-    "build": 326,
-    "date": "2026-12-12"
+    "version": "2.0.27",
+    "build": 327,
+    "date": "2026-12-13"
   },
   "releases": [
+    {
+      "version": "2.0.27",
+      "build": 327,
+      "date": "2026-12-13",
+      "summary": "Extra Brightness from Home and the ••• menu, Face Unlock that turns down your own face less often, and Notification Center that stays open while menu bar icons are hidden.",
+      "highlights": [
+        "Extra Brightness — turn it on from a Home Quick Actions tile or the header's ••• menu",
+        "Face Unlock — fewer misses for your own face, and no failed attempt when you already unlocked with Touch ID, your Apple Watch or your password",
+        "Hide Menu Bar Icons — Notification Center stays open when you click the clock",
+        "Minor fixes and refinements — weather keeps retrying after a slow connection, your licence is checked even when notchy.dev can't be reached, and smaller downloads for Macs that skipped a few updates"
+      ]
+    },
     {
       "version": "2.0.26",
       "build": 326,
