@@ -12,6 +12,7 @@
       <description><![CDATA[<p>Transform files on the Shelf, a Magnifier, License Keys in your Keychain, and coding agents you can follow and answer from the notch.</p><ul><li>Shelf — Transform… (⌘T) compresses, converts, resizes, rotates, removes backgrounds or combines files into a PDF in one sheet, and the floating shelf gathers files into a stack you can open</li><li>New tools — a Magnifier lens (⌃1), License Keys kept safely in your Keychain, Hold to Quit so a stray ⌘Q never closes an app, and a warning when your disk is almost full</li><li>AI Usage — follow each coding agent&#x27;s turn, see a ring beside the notch while one runs, and reply to it from Notchy</li><li>Minor fixes and refinements — an Artist page and Up Next controls in Now Playing, a Basic view in Settings, a Pomodoro page that fits, Arrange Home that stops wiggling when you click Done, always-hidden menu bar icons that stay hidden, a panel that holds its size while you use it, and fewer freezes while your Mac is locked</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
       <pubDate>Tue, 15 Dec 2026 16:50:54 +0000</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
       <enclosure
         url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.28.zip"
         sparkle:edSignature="5sr793SnIh/br+cP8HwpWF1SfHTMS2CXNYvjD6NfO8wmwYBdWM/h4HwtGiCAmiu2xft7Dp3a8kLGUdA9WePzAw=="
@@ -181,6 +182,6 @@
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: m4SplnT5raNWJhPPKH5l/ZxNM/DQ1VZ9/mpWLFl9SphPXf4InLigKmSkLfaUVXvZpTKiKKMgTkk6N4aq+9fFCw==
-length: 13917
+edSignature: I1HL9W16++YINz7Y0p1AmYahsTmesazxgqeVcgdbjnp3W8SWRN3VPvHfDGMOLCb9kLBpJqowyILRFZVVJL31BQ==
+length: 13973
 -->
