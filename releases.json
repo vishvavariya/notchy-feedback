@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-13T00:59:39Z",
+  "generatedAt": "2026-12-15T16:50:55Z",
   "latest": {
-    "version": "2.0.27",
-    "build": 327,
-    "date": "2026-12-13"
+    "version": "2.0.28",
+    "build": 328,
+    "date": "2026-12-15"
   },
   "releases": [
+    {
+      "version": "2.0.28",
+      "build": 328,
+      "date": "2026-12-15",
+      "summary": "Transform files on the Shelf, a Magnifier, License Keys in your Keychain, and coding agents you can follow and answer from the notch.",
+      "highlights": [
+        "Shelf — Transform… (⌘T) compresses, converts, resizes, rotates, removes backgrounds or combines files into a PDF in one sheet, and the floating shelf gathers files into a stack you can open",
+        "New tools — a Magnifier lens (⌃1), License Keys kept safely in your Keychain, Hold to Quit so a stray ⌘Q never closes an app, and a warning when your disk is almost full",
+        "AI Usage — follow each coding agent's turn, see a ring beside the notch while one runs, and reply to it from Notchy",
+        "Minor fixes and refinements — an Artist page and Up Next controls in Now Playing, a Basic view in Settings, a Pomodoro page that fits, Arrange Home that stops wiggling when you click Done, always-hidden menu bar icons that stay hidden, a panel that holds its size while you use it, and fewer freezes while your Mac is locked"
+      ]
+    },
     {
       "version": "2.0.27",
       "build": 327,
