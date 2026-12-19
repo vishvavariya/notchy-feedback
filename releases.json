@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-15T16:50:55Z",
+  "generatedAt": "2026-12-19T15:31:36Z",
   "latest": {
-    "version": "2.0.28",
-    "build": 328,
-    "date": "2026-12-15"
+    "version": "2.0.29",
+    "build": 329,
+    "date": "2026-12-19"
   },
   "releases": [
+    {
+      "version": "2.0.29",
+      "build": 329,
+      "date": "2026-12-19",
+      "summary": "Edit Home full screen with up to four pages, a redesigned screenshot editor, VPN status beside the notch, and cut and paste in Finder.",
+      "highlights": [
+        "Home — a full-screen editor with layout presets, pinned apps and Shortcuts, up to four pages, tab icons and folders, a wide Up Next card, and your recent Apple Notes on the Notes card",
+        "Screenshots — a new editor with a tools rail, Quick Looks, a Glass background, aspect ratios and Motion Screenshot, and a hover grid on the corner thumbnail",
+        "New tools — VPN status beside the notch, ⌘X and ⌘V to move files in Finder, Saved Links, Clean Screen, a quick app uninstall card, a Mac Is Busy alert, and more Quick Settings tiles and pages",
+        "Minor fixes and refinements — clipboard cards and a Clipboard window, API keys and tokens kept out of clipboard history, Transform for video and audio, Notes highlights, lyrics that mark long instrumentals, a smoother lock screen, the Magnifier on ⌃⌥M, Face Unlock on macOS 27.3, an Accessibility setup step that responds to clicks again, and fixes for a PDF crash and several freezes, including right after waking"
+      ]
+    },
     {
       "version": "2.0.28",
       "build": 328,
