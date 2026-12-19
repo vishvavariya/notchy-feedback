@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.29</title>
+      <sparkle:version>329</sparkle:version>
+      <sparkle:shortVersionString>2.0.29</sparkle:shortVersionString>
+      <description><![CDATA[<p>Edit Home full screen with up to four pages, a redesigned screenshot editor, VPN status beside the notch, and cut and paste in Finder.</p><ul><li>Home — a full-screen editor with layout presets, pinned apps and Shortcuts, up to four pages, tab icons and folders, a wide Up Next card, and your recent Apple Notes on the Notes card</li><li>Screenshots — a new editor with a tools rail, Quick Looks, a Glass background, aspect ratios and Motion Screenshot, and a hover grid on the corner thumbnail</li><li>New tools — VPN status beside the notch, ⌘X and ⌘V to move files in Finder, Saved Links, Clean Screen, a quick app uninstall card, a Mac Is Busy alert, and more Quick Settings tiles and pages</li><li>Minor fixes and refinements — clipboard cards and a Clipboard window, API keys and tokens kept out of clipboard history, Transform for video and audio, Notes highlights, lyrics that mark long instrumentals, a smoother lock screen, the Magnifier on ⌃⌥M, Face Unlock on macOS 27.3, an Accessibility setup step that responds to clicks again, and fixes for a PDF crash and several freezes, including right after waking</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Sat, 19 Dec 2026 15:31:36 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.29.zip"
+        sparkle:edSignature="cLC8D8t+KqXgiyetFCDpFK7R/894aMwAc8KEBHhessH9SXd8pXHOF4HiIWBtyAiVVHsszzvqlk1NPvK4DKPXBg=="
+        length="178830926"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.29-from-328.delta"
+          sparkle:deltaFrom="328"
+          sparkle:edSignature="xvYRswmwdmRTIbsZwsWTmz3EBJd6KndTZS0NrJITvZZO7XeYBrQKbDySgYxt0A/CPHufyqtc57qG0+yRPRbNBg=="
+          length="60642674"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.29-from-327.delta"
+          sparkle:deltaFrom="327"
+          sparkle:edSignature="B6uPUzvHWwh2WWOQ/efJrAuS/YbV4HhqZBXDtbiuRB/MMtqbrR2phFJnjV6n91goCryxkpVUr007W5mXWZaLCQ=="
+          length="66015110"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.29-from-326.delta"
+          sparkle:deltaFrom="326"
+          sparkle:edSignature="TJxfzzXdRwMtvYRCKEfkzCHYGdnMzZmk4Gb6i8AH27h98fSkf08DdJCN7Z4pOMNUb9GBBWzP/7vPAPq6IcP8CA=="
+          length="66107242"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.28</title>
       <sparkle:version>328</sparkle:version>
       <sparkle:shortVersionString>2.0.28</sparkle:shortVersionString>
@@ -146,42 +179,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.24</title>
-      <sparkle:version>324</sparkle:version>
-      <sparkle:shortVersionString>2.0.24</sparkle:shortVersionString>
-      <description><![CDATA[<p>Quick Actions you choose, Face Unlock that keeps working, battery alerts like iPhone&#x27;s, and a tidier Settings.</p><ul><li>Home — choose, reorder and add Quick Actions, including links and Shortcuts; the Screenshot button can use Shottr or CleanShot X</li><li>Face Unlock — recognises you more often, keeps your face after updates and password changes, with a sharp notch animation at your display&#x27;s full resolution</li><li>Battery — the charging bolt, time until full, a radar pulse at Low Battery, a grey battery when charging is paused, and a glow around the battery, as on iPhone</li><li>Minor fixes and refinements — keep Apple&#x27;s menu bar icons like Focus in view, choose whether a meeting shows its time left, no macOS banner when Notchy switches Focus, Trackpad Edge Sliders that ignore resting palms, fewer freezes, and stronger checks that your copy of Notchy is genuine</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Sat, 05 Dec 2026 21:45:02 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.24.zip"
-        sparkle:edSignature="aWeWnaa5nkI9sMnNmhpUMGgJMSkEr72CTskCZbF2hNjNfxF5hjs6NpFskRAf42j5QWssOjM19AsnGderoOFZBA=="
-        length="165563380"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.24-from-323.delta"
-          sparkle:deltaFrom="323"
-          sparkle:edSignature="dXrS3A1d9S8cx4zyYcbrlk/FY5eaCGdy+N0GYupMqvgmnfC5U65W1EX82/XDucyhRT9DjkBboFU3rDnk7gg9AQ=="
-          length="45177922"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.24-from-322.delta"
-          sparkle:deltaFrom="322"
-          sparkle:edSignature="VFkpB6qzZR16vQzfkjNxAeE2IFaYDxO6wyIuiAkZTOOJhoyCrXQ5ov7d+wR6NKMDPEsQHNZ96Ef6lkZD5SwEDA=="
-          length="45332346"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.24-from-321.delta"
-          sparkle:deltaFrom="321"
-          sparkle:edSignature="IJj+m47z/yOIHJYgUWMe4j+DoOzalRzb4Z2uIjtqxrw1MwruKaNTzhH6hqTn9v40B/pHXY85d0LgZvb74SmmDA=="
-          length="45377758"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: I1HL9W16++YINz7Y0p1AmYahsTmesazxgqeVcgdbjnp3W8SWRN3VPvHfDGMOLCb9kLBpJqowyILRFZVVJL31BQ==
-length: 13973
+edSignature: HNQGWoBJbAq8Q1r6nc72CiOKibavHLf28JNhuvmP9Mt5jgCjhk9uwU2XA/18Ma8ro8LbKoVCPSylRBF3n3kkDA==
+length: 14205
 -->
