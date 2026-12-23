@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-19T15:31:36Z",
+  "generatedAt": "2026-12-23T13:17:02Z",
   "latest": {
-    "version": "2.0.29",
-    "build": 329,
-    "date": "2026-12-19"
+    "version": "2.0.30",
+    "build": 330,
+    "date": "2026-12-23"
   },
   "releases": [
+    {
+      "version": "2.0.30",
+      "build": 330,
+      "date": "2026-12-23",
+      "summary": "Smoother motion everywhere, more coding agents beside the notch, Manage Macs for your license, and a redesigned All Tools.",
+      "highlights": [
+        "Motion — the panel opens and closes more smoothly, folders grow out of their tile, dropped files fly into place, and Home cards fade in their first data instead of cutting",
+        "License and Settings — see which Macs use your license and move it to this one, recover a lost key from Lost Your Key?, filter All Tools by category, and choose Always, While Active or Never for each display",
+        "New tools — follow Gemini CLI, Copilot CLI, Droid and OpenCode from the notch, import your clipboard history from Raycast, lock the trackpad while you clean the keyboard, trim a video, remove its audio or split a PDF in Transform, restore a snapped window's size, custom words for Dictation, music that pauses during calls, and automatic Stay Awake while a build, download or coding agent runs",
+        "Minor fixes and refinements — repeated message islands when several arrive at once, a playful pet care card, a VPN Disconnected island, running work on the lock screen, whole album covers that blend into the lock screen, tabs below the panel on Macs with a notch unless you picked a place, degrees in the calculator, better VoiceOver and keyboard access, lower energy use, and fixes for a PDF crash and several freezes"
+      ]
+    },
     {
       "version": "2.0.29",
       "build": 329,
