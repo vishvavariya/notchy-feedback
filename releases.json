@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-23T13:17:02Z",
+  "generatedAt": "2026-12-24T13:09:28Z",
   "latest": {
-    "version": "2.0.30",
-    "build": 330,
-    "date": "2026-12-23"
+    "version": "2.0.31",
+    "build": 331,
+    "date": "2026-12-24"
   },
   "releases": [
+    {
+      "version": "2.0.31",
+      "build": 331,
+      "date": "2026-12-24",
+      "summary": "Tabs back in the header unless you chose otherwise, smoother Trackpad Edges with a Sensitivity slider, and fixes for two freezes.",
+      "highlights": [
+        "Tabs — if you never picked a Tab Bar, your tabs are back in the header, and Below the Panel now works on every Mac and display, not only at a notch",
+        "Trackpad Edges — a Sensitivity slider in Settings › Pointer, slides that start from your Mac's real brightness or keyboard lighting level, and a level at the notch even with the volume and brightness popups off",
+        "Notifications — in a burst of messages, a hidden banner that macOS brings back no longer stays behind its island",
+        "Minor fixes and refinements — readable numbers on the Clean Keyboard and Stay Awake length ruler, a files symbol for the Shelf count, a second try when macOS refuses to hide menu bar icons, stronger checks that your copy of Notchy is genuine, and fixes for freezes while the Mac locks and when Settings closes on an Intel Mac"
+      ]
+    },
     {
       "version": "2.0.30",
       "build": 330,
