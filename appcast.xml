@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.31</title>
+      <sparkle:version>331</sparkle:version>
+      <sparkle:shortVersionString>2.0.31</sparkle:shortVersionString>
+      <description><![CDATA[<p>Tabs back in the header unless you chose otherwise, smoother Trackpad Edges with a Sensitivity slider, and fixes for two freezes.</p><ul><li>Tabs — if you never picked a Tab Bar, your tabs are back in the header, and Below the Panel now works on every Mac and display, not only at a notch</li><li>Trackpad Edges — a Sensitivity slider in Settings › Pointer, slides that start from your Mac&#x27;s real brightness or keyboard lighting level, and a level at the notch even with the volume and brightness popups off</li><li>Notifications — in a burst of messages, a hidden banner that macOS brings back no longer stays behind its island</li><li>Minor fixes and refinements — readable numbers on the Clean Keyboard and Stay Awake length ruler, a files symbol for the Shelf count, a second try when macOS refuses to hide menu bar icons, stronger checks that your copy of Notchy is genuine, and fixes for freezes while the Mac locks and when Settings closes on an Intel Mac</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Thu, 24 Dec 2026 13:09:27 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.31.zip"
+        sparkle:edSignature="21F/DSGlb2DJfy73zTkSA6P5m9Erd1ujvEBXOFH/MTapv2U00EvrL0dccjH5qzikCLGx0wmpPZUlvTmRcDNICg=="
+        length="192284346"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.31-from-330.delta"
+          sparkle:deltaFrom="330"
+          sparkle:edSignature="5KPKE4tWTPD7lqI3p+xJJuJfYFcA+A81AdSvCuB7ZsT1Fn0RtkOJqo59EAJs9WdmV7SCIpYWL0Y73hatHmgqBQ=="
+          length="29131514"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.31-from-329.delta"
+          sparkle:deltaFrom="329"
+          sparkle:edSignature="d+C6BJ/Xuklh9HXRbwCp3+wKsFB1/CRVHqVGXsKife6TA3lF3GYdbnj/OI6I6f/FrYU/eJjry2ObFm2MzLSyAw=="
+          length="75212742"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.31-from-328.delta"
+          sparkle:deltaFrom="328"
+          sparkle:edSignature="SjVE7lzoFdvKAMtnQK78G/H9jMpw0FLhfUGvjWmz0+Pkb+V4b5e+AtrpsMh13BxPHwRTJ6kjlbG6AleT+Vh6BQ=="
+          length="82046942"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.30</title>
       <sparkle:version>330</sparkle:version>
       <sparkle:shortVersionString>2.0.30</sparkle:shortVersionString>
@@ -145,43 +178,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.26</title>
-      <sparkle:version>326</sparkle:version>
-      <sparkle:shortVersionString>2.0.26</sparkle:shortVersionString>
-      <description><![CDATA[<p>Trackpad Edge Slider zones you can move and resize, a Sound Mixer inside the panel, and a Shelf that follows your pointer.</p><ul><li>Trackpad Edge Sliders — move and resize each edge&#x27;s zone by dragging it on the trackpad in Settings</li><li>Now Playing — the Sound Mixer opens inside the panel, and opening Notchy while music plays or a timer runs takes you to it even with a Default Tab set</li><li>Shelf — the highlight follows your pointer, so the ••• menu always works on the file under it</li><li>Minor fixes and refinements — the eyedropper and screenshots no longer pick up the pointer trail, Notification Center stays open while menu bar icons are hidden, weather recovers after a busy server, update disk images eject reliably, fewer freezes when unlocking and hiding the pointer, and stronger checks that your copy of Notchy is genuine</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Sat, 12 Dec 2026 08:00:07 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <sparkle:criticalUpdate></sparkle:criticalUpdate>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.26.zip"
-        sparkle:edSignature="b/Pbb4Y5HLKTy76GgqbpYKyo8pfZjAcresq+/qw7BXNJqG2Hp5767aiUHSRMOAkxjY9e5YBx1foR+VQ1qCCYDA=="
-        length="166293469"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.26-from-325.delta"
-          sparkle:deltaFrom="325"
-          sparkle:edSignature="FLZvhgQMYQmw8i/yzKGthzLR5LwmPVWJgz0zeMo289Ym1Usa1AWXM7hlbaWaZFJGqIxQoAqKdNFoao73JXHNAw=="
-          length="45287422"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.26-from-324.delta"
-          sparkle:deltaFrom="324"
-          sparkle:edSignature="dMsUS6g8zS0IQtyuB0ho2SGwp4VkYRAdh5HR5ZAE0oEKNq3n2eOD7Ru1Ji8oQg+EXfnKLqW498efOfqbHDeZDQ=="
-          length="46387990"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.26-from-323.delta"
-          sparkle:deltaFrom="323"
-          sparkle:edSignature="tBAwnU23wV724kJzVg7aGLb28qUxjrVHzybUawHGb7bPoi3urltk4ELjbwsQUrMdzwuoLeQR0qEA2SB4NRlXDw=="
-          length="48414282"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: pDaQFdawy+jEuHdRpeI2cOJ92x6GUyIxF4cShaD5XtflghZSeAeQ/GMSuhKk6GxMcgDHT7XtZZiYWKZhvmbwDQ==
-length: 14918
+edSignature: eJDbLZE45PSWcXcastL4KTyMdLmOvpm3Nwseb4W0qEu1K57muroAemTsyi7g/fdrJOELXIe8rbAhETyhkHisBg==
+length: 14974
 -->
