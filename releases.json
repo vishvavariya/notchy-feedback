@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-24T13:09:28Z",
+  "generatedAt": "2026-12-25T00:49:54Z",
   "latest": {
-    "version": "2.0.31",
-    "build": 331,
-    "date": "2026-12-24"
+    "version": "2.0.32",
+    "build": 332,
+    "date": "2026-12-25"
   },
   "releases": [
+    {
+      "version": "2.0.32",
+      "build": 332,
+      "date": "2026-12-25",
+      "summary": "A steadier panel around the notch, swipes that work right on your tabs, and better VoiceOver and keyboard support.",
+      "highlights": [
+        "Panel — with the tabs below it, content no longer hides behind the camera, a fixed-size panel and its dock stay put as you switch tabs, and clicks beside the dock reach the app behind",
+        "Swipe to Change Tabs — now works right over the tabs, in the header under a notch and in the dock",
+        "Accessibility — VoiceOver, Voice Control and Switch Control can press All Tabs, Install Update, Fan Control, Home cards and the lock screen player's menus, and Home folders open from the keyboard",
+        "Minor fixes and refinements — Reset Home also resets Rows, clearer wording when you clear the clipboard, and fewer freezes from app icons, wallpaper, slow drives and the menu bar"
+      ]
+    },
     {
       "version": "2.0.31",
       "build": 331,
