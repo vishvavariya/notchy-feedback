@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-25T19:19:27Z",
+  "generatedAt": "2026-12-25T22:04:10Z",
   "latest": {
-    "version": "2.0.33",
-    "build": 333,
+    "version": "2.0.34",
+    "build": 334,
     "date": "2026-12-25"
   },
   "releases": [
+    {
+      "version": "2.0.34",
+      "build": 334,
+      "date": "2026-12-25",
+      "summary": "Bring back the gray cards on Home with the new Card Backgrounds setting.",
+      "highlights": [
+        "Card Backgrounds — turn it on in Settings › Home to show a gray background behind each card instead of lines between them"
+      ]
+    },
     {
       "version": "2.0.33",
       "build": 333,
@@ -15,7 +24,7 @@
         "Panel and islands — opening and closing no longer jumps, the panel grows out of the notch with its content in place, and tabs and outlines move together with it",
         "Messages — text longer than one line shows again, with Join, Maps and Open Link buttons when a message has a link",
         "Command palette — answers dates and times, such as days since 1 dec or 1h30 + 45m, reads a decimal comma, and keeps clips with Hide Preview private",
-        "Minor fixes and refinements — Card Backgrounds in Settings › Home brings back the gray Home cards, Cuely asks before it hides Notchy on every display, Show Notch in Settings and the Dock menu brings it back, shortcuts and paste work on Dvorak, AZERTY and QWERTZ, reminders stay when Reminders is slow to answer, and fewer freezes from app icons"
+        "Minor fixes and refinements — Cuely asks before it hides Notchy on every display, Show Notch in Settings and the Dock menu brings it back, shortcuts and paste work on Dvorak, AZERTY and QWERTZ, reminders stay when Reminders is slow to answer, and fewer freezes from app icons"
       ]
     },
     {
