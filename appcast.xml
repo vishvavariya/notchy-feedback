@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.32</title>
+      <sparkle:version>332</sparkle:version>
+      <sparkle:shortVersionString>2.0.32</sparkle:shortVersionString>
+      <description><![CDATA[<p>A steadier panel around the notch, swipes that work right on your tabs, and better VoiceOver and keyboard support.</p><ul><li>Panel — with the tabs below it, content no longer hides behind the camera, a fixed-size panel and its dock stay put as you switch tabs, and clicks beside the dock reach the app behind</li><li>Swipe to Change Tabs — now works right over the tabs, in the header under a notch and in the dock</li><li>Accessibility — VoiceOver, Voice Control and Switch Control can press All Tabs, Install Update, Fan Control, Home cards and the lock screen player&#x27;s menus, and Home folders open from the keyboard</li><li>Minor fixes and refinements — Reset Home also resets Rows, clearer wording when you clear the clipboard, and fewer freezes from app icons, wallpaper, slow drives and the menu bar</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Fri, 25 Dec 2026 00:49:53 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.32.zip"
+        sparkle:edSignature="lQKP8B9iLqTq7OIdHjeCZgs96jv0LcxOJp0pC2PImm2l6IHOwzkFy2T2MYfFqSKRs2pCmFKoPPDKhNGjIj5GCg=="
+        length="192316544"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.32-from-331.delta"
+          sparkle:deltaFrom="331"
+          sparkle:edSignature="4AhqCAaHRDg1nZnjd275IQPvF9ii6MFLbQMEUKgi/6iy73pHWqiFAINS01WsZKuL3OkZthlU6vENlJ1W1uyYBg=="
+          length="12403902"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.32-from-330.delta"
+          sparkle:deltaFrom="330"
+          sparkle:edSignature="mLPR/v7IvXFKVnk72pmDrTj8hnHuMGEO48csUG6rMtTYs9Gwd8GH1+FGGNvj1Ro94oSBM6UOD0+Z9wtybRNeBg=="
+          length="30514930"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.32-from-329.delta"
+          sparkle:deltaFrom="329"
+          sparkle:edSignature="+kpNghUr6HWS7ZSFny2K0p3nRQTHcuIfkLpZJQHCApNb7B0kvHvncGV8dU5iL++x+MaJp3EPFL0Aa+7/sGAjAQ=="
+          length="75353382"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.31</title>
       <sparkle:version>331</sparkle:version>
       <sparkle:shortVersionString>2.0.31</sparkle:shortVersionString>
@@ -145,42 +178,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.27</title>
-      <sparkle:version>327</sparkle:version>
-      <sparkle:shortVersionString>2.0.27</sparkle:shortVersionString>
-      <description><![CDATA[<p>Extra Brightness from Home and the ••• menu, Face Unlock that turns down your own face less often, and Notification Center that stays open while menu bar icons are hidden.</p><ul><li>Extra Brightness — turn it on from a Home Quick Actions tile or the header&#x27;s ••• menu</li><li>Face Unlock — fewer misses for your own face, and no failed attempt when you already unlocked with Touch ID, your Apple Watch or your password</li><li>Hide Menu Bar Icons — Notification Center stays open when you click the clock</li><li>Minor fixes and refinements — weather keeps retrying after a slow connection, your licence is checked even when notchy.dev can&#x27;t be reached, and smaller downloads for Macs that skipped a few updates</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Sun, 13 Dec 2026 00:59:39 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.27.zip"
-        sparkle:edSignature="ozvxEtYFcb3kriMEfqcPTWJIgohHCzDc/H4J90DRDFh3kGY6qm54CnS/DcER3p/GUqaGvFoDzFKeUO8E5GSHDA=="
-        length="166306517"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.27-from-326.delta"
-          sparkle:deltaFrom="326"
-          sparkle:edSignature="9M5o0kS7tcFzeTqOGem3RC0I/0430JDe/lQ1OcBjOsXAHH99E1SeBKD9Nmy512/4Ik0l//cHjVUggQ2lwM3NAg=="
-          length="9252130"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.27-from-325.delta"
-          sparkle:deltaFrom="325"
-          sparkle:edSignature="0iu5YMbVOpIhuXhJEVkHGjgLfeg8Anw1w1wavubXjI5ItpP/3Z0ZY85fgboE/8DaBsBltZo96PzgGlNh6wz3AA=="
-          length="45372762"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.27-from-324.delta"
-          sparkle:deltaFrom="324"
-          sparkle:edSignature="4JaruK9wXTjvPzgfTFim1SYLkVCS8k6mONXRfmHr8VL5xs/uNs7h5WCHtQglI+OTuZQJtvy5MoE2JOQ3tx5eDA=="
-          length="46402558"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: eJDbLZE45PSWcXcastL4KTyMdLmOvpm3Nwseb4W0qEu1K57muroAemTsyi7g/fdrJOELXIe8rbAhETyhkHisBg==
-length: 14974
+edSignature: E/UKwi6rQhnyOJM/VrBuSOHjCSh2yYzS/K31efHxE2VreHCN77xHsSVc35q2PKIhZ8AlJkWfuIjiPdzqKDPtBQ==
+length: 15052
 -->
