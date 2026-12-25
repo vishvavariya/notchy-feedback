@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.33</title>
+      <sparkle:version>333</sparkle:version>
+      <sparkle:shortVersionString>2.0.33</sparkle:shortVersionString>
+      <description><![CDATA[<p>The panel opens and closes smoothly again, messages show their text and links, and shortcuts follow your keyboard layout.</p><ul><li>Panel and islands — opening and closing no longer jumps, the panel grows out of the notch with its content in place, and tabs and outlines move together with it</li><li>Messages — text longer than one line shows again, with Join, Maps and Open Link buttons when a message has a link</li><li>Command palette — answers dates and times, such as days since 1 dec or 1h30 + 45m, reads a decimal comma, and keeps clips with Hide Preview private</li><li>Minor fixes and refinements — Card Backgrounds in Settings › Home brings back the gray Home cards, Cuely asks before it hides Notchy on every display, Show Notch in Settings and the Dock menu brings it back, shortcuts and paste work on Dvorak, AZERTY and QWERTZ, reminders stay when Reminders is slow to answer, and fewer freezes from app icons</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Fri, 25 Dec 2026 19:19:26 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.33.zip"
+        sparkle:edSignature="uQViNbT4IXIpkrVBA/I3inDXQ8gqyc8dni63rwAVS6QslnFLpoLDV+2sPC+hUkzdnf13MA2slGBOY6rVLYnvDw=="
+        length="192520899"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.33-from-332.delta"
+          sparkle:deltaFrom="332"
+          sparkle:edSignature="ItacsonUkkC4XoNrIoDhGvG3Hgn4/hykwxR8HD99ikEdq6t7ZEHwmAAhL6IELSlNH0MGodEr6Dym5SqjYFO4BQ=="
+          length="43048902"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.33-from-331.delta"
+          sparkle:deltaFrom="331"
+          sparkle:edSignature="dlkOl16Jmn3adj595OFOV2LXUdqSSR8Gd0XC6FsWS3C9MUIditWQ9ISAMqDjWkMFhSMK2PpigHzfA6nQ98ivDg=="
+          length="43627094"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.33-from-330.delta"
+          sparkle:deltaFrom="330"
+          sparkle:edSignature="2q8zCQJitMLE1sO8U/VIjcHFty3O3/BKRZ1xK1ZtvdAg6Ob1QP+QA03mTH+xxncDoEAI2cxqArZsvK0dhiuiAg=="
+          length="44111898"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.32</title>
       <sparkle:version>332</sparkle:version>
       <sparkle:shortVersionString>2.0.32</sparkle:shortVersionString>
@@ -138,49 +171,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.28</title>
-      <sparkle:version>328</sparkle:version>
-      <sparkle:shortVersionString>2.0.28</sparkle:shortVersionString>
-      <description><![CDATA[<p>Transform files on the Shelf, a Magnifier, License Keys in your Keychain, and coding agents you can follow and answer from the notch.</p><ul><li>Shelf — Transform… (⌘T) compresses, converts, resizes, rotates, removes backgrounds or combines files into a PDF in one sheet, and the floating shelf gathers files into a stack you can open</li><li>New tools — a Magnifier lens (⌃1), License Keys kept safely in your Keychain, Hold to Quit so a stray ⌘Q never closes an app, and a warning when your disk is almost full</li><li>AI Usage — follow each coding agent&#x27;s turn, see a ring beside the notch while one runs, and reply to it from Notchy</li><li>Minor fixes and refinements — an Artist page and Up Next controls in Now Playing, a Basic view in Settings, a Pomodoro page that fits, Arrange Home that stops wiggling when you click Done, always-hidden menu bar icons that stay hidden, a panel that holds its size while you use it, and fewer freezes while your Mac is locked</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Tue, 15 Dec 2026 16:50:54 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <sparkle:criticalUpdate></sparkle:criticalUpdate>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.28.zip"
-        sparkle:edSignature="5sr793SnIh/br+cP8HwpWF1SfHTMS2CXNYvjD6NfO8wmwYBdWM/h4HwtGiCAmiu2xft7Dp3a8kLGUdA9WePzAw=="
-        length="171581033"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.28-from-327.delta"
-          sparkle:deltaFrom="327"
-          sparkle:edSignature="/AxTs8lf1wUvQisj69sn+0hJi2TVKulhGtk7vs8CFRMJRvJVqfclrG8RAz5qLQbP1+g5QrqR7I6G9HwT4YllCQ=="
-          length="54168154"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.28-from-326.delta"
-          sparkle:deltaFrom="326"
-          sparkle:edSignature="s5szClRLW6AuTwYqkHcTKHOf3P8rJ9/TYWG9kclnTtjjIB1ZqMV+87z4zNkUzj24VUHtveOaVqk/fZqCtS/VAQ=="
-          length="54148698"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.28-from-325.delta"
-          sparkle:deltaFrom="325"
-          sparkle:edSignature="YFn7UXEz7ecnResNAfPunjkib+sMchW4EYWVvlkNGZDVXwNLn34gI1qAOVtThOWwtY2uJhmei8VGaFZjXqmQCA=="
-          length="55960350"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.28-from-324.delta"
-          sparkle:deltaFrom="324"
-          sparkle:edSignature="ixFU92kziDVJBJWoNFoD70dy63KG9k72mmb71bhC9O7xy0iHtbmt1rPsJxKOSdjLMEhETM771QGsymXzBrdUAw=="
-          length="56404198"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: E/UKwi6rQhnyOJM/VrBuSOHjCSh2yYzS/K31efHxE2VreHCN77xHsSVc35q2PKIhZ8AlJkWfuIjiPdzqKDPtBQ==
-length: 15052
+edSignature: 18VZhAwEj3+L8E9XDRjdaY4LtgFChoMer9HIZzU/Uk8j5sS2Y82YXNtzRjaCV3CfiTmfR57mmWmfiGW6xov6Bw==
+length: 14598
 -->
