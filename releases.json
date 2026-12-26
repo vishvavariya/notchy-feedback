@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-25T22:04:10Z",
+  "generatedAt": "2026-12-26T16:14:54Z",
   "latest": {
-    "version": "2.0.34",
-    "build": 334,
-    "date": "2026-12-25"
+    "version": "2.0.35",
+    "build": 335,
+    "date": "2026-12-26"
   },
   "releases": [
+    {
+      "version": "2.0.35",
+      "build": 335,
+      "date": "2026-12-26",
+      "summary": "Close windows right from Mission Control, drop files on the Shelf with fewer surprises, and read every lyric line on the Lock Screen.",
+      "highlights": [
+        "Mission Control — on macOS 27, point at a window to close it with a button or ⌘W, minimize it with ⌘M or quit its app with ⌘Q; turn it on in Settings › Spaces",
+        "Shelf — zipping one folder or app keeps it whole, so an app unzips as an app again, and dropping from Photos or Mail says when it is still waiting for the files and tells you if they never arrive",
+        "Lock Screen — in the full-screen player every lyric line is easy to read, on a plain dark color taken from the cover",
+        "Minor fixes and refinements — opening the panel by hovering no longer slides its content in from the left, and selecting text, the clipboard and the command palette no longer freeze when Apple Intelligence is slow to answer"
+      ]
+    },
     {
       "version": "2.0.34",
       "build": 334,
