@@ -1,11 +1,22 @@
 {
-  "generatedAt": "2026-12-26T16:14:54Z",
+  "generatedAt": "2026-12-26T19:46:47Z",
   "latest": {
-    "version": "2.0.35",
-    "build": 335,
+    "version": "2.0.36",
+    "build": 336,
     "date": "2026-12-26"
   },
   "releases": [
+    {
+      "version": "2.0.36",
+      "build": 336,
+      "date": "2026-12-26",
+      "summary": "Mission Control's window buttons are more dependable, and the price in Notchy always matches notchy.dev.",
+      "highlights": [
+        "Mission Control — a click on the close button always counts, and the window buttons come back by themselves if they disappear while Mission Control is still open",
+        "Price — if you're still on the trial, the price you see in Notchy now always matches notchy.dev",
+        "Settings › About — a link to Peekaboo, our Finder alternative"
+      ]
+    },
     {
       "version": "2.0.35",
       "build": 335,
