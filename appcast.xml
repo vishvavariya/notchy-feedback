@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.36</title>
+      <sparkle:version>336</sparkle:version>
+      <sparkle:shortVersionString>2.0.36</sparkle:shortVersionString>
+      <description><![CDATA[<p>Mission Control&#x27;s window buttons are more dependable, and the price in Notchy always matches notchy.dev.</p><ul><li>Mission Control — a click on the close button always counts, and the window buttons come back by themselves if they disappear while Mission Control is still open</li><li>Price — if you&#x27;re still on the trial, the price you see in Notchy now always matches notchy.dev</li><li>Settings › About — a link to Peekaboo, our Finder alternative</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Sat, 26 Dec 2026 19:46:47 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.36.zip"
+        sparkle:edSignature="1hemLN6JvkJkr4/+MeEGoXymwLK106cE/+aWHgjBus9NiLCkNLryB/p3PfGgH2DAstyD8mANI/GC2Vlu4SSaBQ=="
+        length="192710287"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.36-from-335.delta"
+          sparkle:deltaFrom="335"
+          sparkle:edSignature="dxh4pDMmZmvjR+r6wg3B9lCDWx2ZCvIs7l93w3ziOYHWzcRSiSMzPGbyCGFQSr574/T4Vy87zYmVIfv3VzGyBQ=="
+          length="46079522"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.36-from-334.delta"
+          sparkle:deltaFrom="334"
+          sparkle:edSignature="5i2SY3rWd9SUIJLZlIb0/C69Ur6sA0kkLR8aqvisYN/gu7m++YeqpqalM+r4GJe0YOtJmGY1RH2oWixVbLFZCw=="
+          length="50451814"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.36-from-333.delta"
+          sparkle:deltaFrom="333"
+          sparkle:edSignature="9wUSTyPcPUAp/AAi75mSHqBrCuONP9WGCCxvoaKcHhYhKgHItCeDCjZosYzS5PSH+RiHnAoaqNKhlsds8lEDDw=="
+          length="50682866"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.35</title>
       <sparkle:version>335</sparkle:version>
       <sparkle:shortVersionString>2.0.35</sparkle:shortVersionString>
@@ -137,42 +170,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.31</title>
-      <sparkle:version>331</sparkle:version>
-      <sparkle:shortVersionString>2.0.31</sparkle:shortVersionString>
-      <description><![CDATA[<p>Tabs back in the header unless you chose otherwise, smoother Trackpad Edges with a Sensitivity slider, and fixes for two freezes.</p><ul><li>Tabs — if you never picked a Tab Bar, your tabs are back in the header, and Below the Panel now works on every Mac and display, not only at a notch</li><li>Trackpad Edges — a Sensitivity slider in Settings › Pointer, slides that start from your Mac&#x27;s real brightness or keyboard lighting level, and a level at the notch even with the volume and brightness popups off</li><li>Notifications — in a burst of messages, a hidden banner that macOS brings back no longer stays behind its island</li><li>Minor fixes and refinements — readable numbers on the Clean Keyboard and Stay Awake length ruler, a files symbol for the Shelf count, a second try when macOS refuses to hide menu bar icons, stronger checks that your copy of Notchy is genuine, and fixes for freezes while the Mac locks and when Settings closes on an Intel Mac</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Thu, 24 Dec 2026 13:09:27 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.31.zip"
-        sparkle:edSignature="21F/DSGlb2DJfy73zTkSA6P5m9Erd1ujvEBXOFH/MTapv2U00EvrL0dccjH5qzikCLGx0wmpPZUlvTmRcDNICg=="
-        length="192284346"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.31-from-330.delta"
-          sparkle:deltaFrom="330"
-          sparkle:edSignature="5KPKE4tWTPD7lqI3p+xJJuJfYFcA+A81AdSvCuB7ZsT1Fn0RtkOJqo59EAJs9WdmV7SCIpYWL0Y73hatHmgqBQ=="
-          length="29131514"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.31-from-329.delta"
-          sparkle:deltaFrom="329"
-          sparkle:edSignature="d+C6BJ/Xuklh9HXRbwCp3+wKsFB1/CRVHqVGXsKife6TA3lF3GYdbnj/OI6I6f/FrYU/eJjry2ObFm2MzLSyAw=="
-          length="75212742"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.31-from-328.delta"
-          sparkle:deltaFrom="328"
-          sparkle:edSignature="SjVE7lzoFdvKAMtnQK78G/H9jMpw0FLhfUGvjWmz0+Pkb+V4b5e+AtrpsMh13BxPHwRTJ6kjlbG6AleT+Vh6BQ=="
-          length="82046942"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: HPmCR9TN88tBPvSK1JDkxLCT7IMzwoLAC5aZq5hfY4VpC9h/lGNlXSY0rf9xYaPBqrZFzaUl7tE4yDks8UDUDA==
-length: 13064
+edSignature: j8VBgN6xoCA0TT5ruFpvv/Kw8SIN/IqU9DdqKrgKXttrpYgN2232/anANmi7yUAylpSeYGRReEgzCnnZYlKqBA==
+length: 12556
 -->
