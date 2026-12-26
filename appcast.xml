@@ -42,7 +42,7 @@
       <title>Version 2.0.33</title>
       <sparkle:version>333</sparkle:version>
       <sparkle:shortVersionString>2.0.33</sparkle:shortVersionString>
-      <description><![CDATA[<p>The panel opens and closes smoothly again, messages show their text and links, and shortcuts follow your keyboard layout.</p><ul><li>Panel and islands — opening and closing no longer jumps, the panel grows out of the notch with its content in place, and tabs and outlines move together with it</li><li>Messages — text longer than one line shows again, with Join, Maps and Open Link buttons when a message has a link</li><li>Command palette — answers dates and times, such as days since 1 dec or 1h30 + 45m, reads a decimal comma, and keeps clips with Hide Preview private</li><li>Minor fixes and refinements — Card Backgrounds in Settings › Home brings back the gray Home cards, Cuely asks before it hides Notchy on every display, Show Notch in Settings and the Dock menu brings it back, shortcuts and paste work on Dvorak, AZERTY and QWERTZ, reminders stay when Reminders is slow to answer, and fewer freezes from app icons</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <description><![CDATA[<p>The panel opens and closes smoothly again, messages show their text and links, and shortcuts follow your keyboard layout.</p><ul><li>Panel and islands — opening and closing no longer jumps, the panel grows out of the notch with its content in place, and tabs and outlines move together with it</li><li>Messages — text longer than one line shows again, with Join, Maps and Open Link buttons when a message has a link</li><li>Command palette — answers dates and times, such as days since 1 dec or 1h30 + 45m, reads a decimal comma, and keeps clips with Hide Preview private</li><li>Minor fixes and refinements — Cuely asks before it hides Notchy on every display, Show Notch in Settings and the Dock menu brings it back, shortcuts and paste work on Dvorak, AZERTY and QWERTZ, reminders stay when Reminders is slow to answer, and fewer freezes from app icons</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
       <pubDate>Fri, 25 Dec 2026 19:19:26 +0000</pubDate>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
@@ -174,6 +174,6 @@
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: WROMTWwcKFkoGp4sryqad+nx6dAO9/brli3Fwq4D0TK5eM2BWjdoxEa27m5gE+AH/YTMfr4/EdVAFK5saa4ICw==
-length: 13674
+edSignature: gVlx8NcOtanuWLqnw2lHQRFLIoDTBdo9ExcdQbGTpXE5LvNB77gdCX6t7cIiCJt9hTiD7oXpV8w8cCpVY9rVBQ==
+length: 13603
 -->
