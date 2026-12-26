@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.35</title>
+      <sparkle:version>335</sparkle:version>
+      <sparkle:shortVersionString>2.0.35</sparkle:shortVersionString>
+      <description><![CDATA[<p>Close windows right from Mission Control, drop files on the Shelf with fewer surprises, and read every lyric line on the Lock Screen.</p><ul><li>Mission Control — on macOS 27, point at a window to close it with a button or ⌘W, minimize it with ⌘M or quit its app with ⌘Q; turn it on in Settings › Spaces</li><li>Shelf — zipping one folder or app keeps it whole, so an app unzips as an app again, and dropping from Photos or Mail says when it is still waiting for the files and tells you if they never arrive</li><li>Lock Screen — in the full-screen player every lyric line is easy to read, on a plain dark color taken from the cover</li><li>Minor fixes and refinements — opening the panel by hovering no longer slides its content in from the left, and selecting text, the clipboard and the command palette no longer freeze when Apple Intelligence is slow to answer</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Sat, 26 Dec 2026 16:14:53 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.35.zip"
+        sparkle:edSignature="5qqK8pEqYPDGH9ztSvZP/EoKPrgezJ5Lr973anhUzGLhmWUADFAzbiCR053Yox+twGHaxwtyOjdBeVMQxd+YDw=="
+        length="192683799"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.35-from-334.delta"
+          sparkle:deltaFrom="334"
+          sparkle:edSignature="iPTGLCbEOr7YA7hH3ZEnQAaFzoH/4raVsY6MSpSWDdXIevPOwja1ExwHG7GRnYdTCcr16EPqC0B2Jw6X1Tw2CQ=="
+          length="49678266"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.35-from-333.delta"
+          sparkle:deltaFrom="333"
+          sparkle:edSignature="z/z7IdJCvLUjVFZKBA2OJWQRyfbB9JUb+gCnRTQ1VcII1oyRaRXkD+VtGvbh3uAMkajUMzeJToev/Ez2UgZLDg=="
+          length="49823158"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.35-from-332.delta"
+          sparkle:deltaFrom="332"
+          sparkle:edSignature="s6TXlSdRNGkYH37hm2xCpec+pMvuCEf2RpcgNjRVMvnFEoyCUv+IRsffQcFVrqAwIctaau4PypGyfCPYuJPmCg=="
+          length="51775438"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.34</title>
       <sparkle:version>334</sparkle:version>
       <sparkle:shortVersionString>2.0.34</sparkle:shortVersionString>
@@ -137,43 +170,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.30</title>
-      <sparkle:version>330</sparkle:version>
-      <sparkle:shortVersionString>2.0.30</sparkle:shortVersionString>
-      <description><![CDATA[<p>Smoother motion everywhere, more coding agents beside the notch, Manage Macs for your license, and a redesigned All Tools.</p><ul><li>Motion — the panel opens and closes more smoothly, folders grow out of their tile, dropped files fly into place, and Home cards fade in their first data instead of cutting</li><li>License and Settings — see which Macs use your license and move it to this one, recover a lost key from Lost Your Key?, filter All Tools by category, and choose Always, While Active or Never for each display</li><li>New tools — follow Gemini CLI, Copilot CLI, Droid and OpenCode from the notch, import your clipboard history from Raycast, lock the trackpad while you clean the keyboard, trim a video, remove its audio or split a PDF in Transform, restore a snapped window&#x27;s size, custom words for Dictation, music that pauses during calls, and automatic Stay Awake while a build, download or coding agent runs</li><li>Minor fixes and refinements — repeated message islands when several arrive at once, a playful pet care card, a VPN Disconnected island, running work on the lock screen, whole album covers that blend into the lock screen, tabs below the panel on Macs with a notch unless you picked a place, degrees in the calculator, better VoiceOver and keyboard access, lower energy use, and fixes for a PDF crash and several freezes</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Wed, 23 Dec 2026 13:17:01 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <sparkle:criticalUpdate></sparkle:criticalUpdate>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.30.zip"
-        sparkle:edSignature="GgbPOMLaaHHm2qhzthX5fyw8QB2ZNzEm9WIhXRBT3XXdDVD3AB0LtmsaZgjCrjT0Fs/YPbMKflPc8hAfxijOCg=="
-        length="192252038"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.30-from-329.delta"
-          sparkle:deltaFrom="329"
-          sparkle:edSignature="Q7OcioKwNlNtplK/bS805/Pkwz7HxjpvnbOI7vwkL0anPTDUKpyKLtpN+dbEyC+mo+EDh3Lkukzk8StG095uAg=="
-          length="75084518"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.30-from-328.delta"
-          sparkle:deltaFrom="328"
-          sparkle:edSignature="njcK/Y1wDm+JD4XUkBKtv63aI8P+J2PS6hx7Y0kkhWWwGBU8xNAJVLMFfXRlJ0VsH+Gx3u8jIcUu5w+UT46AAw=="
-          length="81921926"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.30-from-327.delta"
-          sparkle:deltaFrom="327"
-          sparkle:edSignature="WQMY6gQm3ek3dfgHez7bcx81OFSBGYP5ag+auT2wAdnmwmzSMtgrhubSNTIA9p79ycT9FTK+NyI4rErgP9fWAQ=="
-          length="85648766"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: gVlx8NcOtanuWLqnw2lHQRFLIoDTBdo9ExcdQbGTpXE5LvNB77gdCX6t7cIiCJt9hTiD7oXpV8w8cCpVY9rVBQ==
-length: 13603
+edSignature: HPmCR9TN88tBPvSK1JDkxLCT7IMzwoLAC5aZq5hfY4VpC9h/lGNlXSY0rf9xYaPBqrZFzaUl7tE4yDks8UDUDA==
+length: 13064
 -->
