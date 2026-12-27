@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-26T19:46:47Z",
+  "generatedAt": "2026-12-27T00:21:04Z",
   "latest": {
-    "version": "2.0.36",
-    "build": 336,
-    "date": "2026-12-26"
+    "version": "2.0.37",
+    "build": 337,
+    "date": "2026-12-27"
   },
   "releases": [
+    {
+      "version": "2.0.37",
+      "build": 337,
+      "date": "2026-12-27",
+      "summary": "Put the full-screen Lock Screen player on a card, with the lyrics beside it.",
+      "highlights": [
+        "Lock Screen — show the full-screen player on a card with the whole cover, at the left, center or right, with the lyrics beside it; choose where in Settings › Lock Screen › Player Card"
+      ]
+    },
     {
       "version": "2.0.36",
       "build": 336,
