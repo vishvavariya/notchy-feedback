@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.37</title>
+      <sparkle:version>337</sparkle:version>
+      <sparkle:shortVersionString>2.0.37</sparkle:shortVersionString>
+      <description><![CDATA[<p>Put the full-screen Lock Screen player on a card, with the lyrics beside it.</p><ul><li>Lock Screen — show the full-screen player on a card with the whole cover, at the left, center or right, with the lyrics beside it; choose where in Settings › Lock Screen › Player Card</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Sun, 27 Dec 2026 00:21:03 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.37.zip"
+        sparkle:edSignature="o6gqrtDvTNfsw9a7wISmHe6F+AnabqKhNDNZ0GRbks1FFpRek3TpUa8+XXAddec3N9TwqotvpFHrX9cCUnxUCA=="
+        length="192809869"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.37-from-336.delta"
+          sparkle:deltaFrom="336"
+          sparkle:edSignature="97Q1igaWmcFhLhyjbK1HOH7aiUmGzs723y4/FbIRARhlzq/Tp/DzRnJdofWVZ4x8CFH9/52v/FqkEkFP+9ZeCA=="
+          length="26701606"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.37-from-335.delta"
+          sparkle:deltaFrom="335"
+          sparkle:edSignature="Dkz6m5rNHstOODGXCKWV8TlL6RsItHNFz3FAkSvVc34PxULsnmVpq2GZA4dfAMuw1JFEUXC+I8uMnDE9N1iYDA=="
+          length="48243078"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.37-from-334.delta"
+          sparkle:deltaFrom="334"
+          sparkle:edSignature="Tv1dFqca0QIQWkHiDPdCHN4DXF9ytVNsv1UtdwJsrGSRIY0zUyR2xKl6bqfGFBNdbPgboUVp+pnZPwol9ROJAw=="
+          length="50536122"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.36</title>
       <sparkle:version>336</sparkle:version>
       <sparkle:shortVersionString>2.0.36</sparkle:shortVersionString>
@@ -137,42 +170,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.32</title>
-      <sparkle:version>332</sparkle:version>
-      <sparkle:shortVersionString>2.0.32</sparkle:shortVersionString>
-      <description><![CDATA[<p>A steadier panel around the notch, swipes that work right on your tabs, and better VoiceOver and keyboard support.</p><ul><li>Panel — with the tabs below it, content no longer hides behind the camera, a fixed-size panel and its dock stay put as you switch tabs, and clicks beside the dock reach the app behind</li><li>Swipe to Change Tabs — now works right over the tabs, in the header under a notch and in the dock</li><li>Accessibility — VoiceOver, Voice Control and Switch Control can press All Tabs, Install Update, Fan Control, Home cards and the lock screen player&#x27;s menus, and Home folders open from the keyboard</li><li>Minor fixes and refinements — Reset Home also resets Rows, clearer wording when you clear the clipboard, and fewer freezes from app icons, wallpaper, slow drives and the menu bar</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Fri, 25 Dec 2026 00:49:53 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.32.zip"
-        sparkle:edSignature="lQKP8B9iLqTq7OIdHjeCZgs96jv0LcxOJp0pC2PImm2l6IHOwzkFy2T2MYfFqSKRs2pCmFKoPPDKhNGjIj5GCg=="
-        length="192316544"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.32-from-331.delta"
-          sparkle:deltaFrom="331"
-          sparkle:edSignature="4AhqCAaHRDg1nZnjd275IQPvF9ii6MFLbQMEUKgi/6iy73pHWqiFAINS01WsZKuL3OkZthlU6vENlJ1W1uyYBg=="
-          length="12403902"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.32-from-330.delta"
-          sparkle:deltaFrom="330"
-          sparkle:edSignature="mLPR/v7IvXFKVnk72pmDrTj8hnHuMGEO48csUG6rMtTYs9Gwd8GH1+FGGNvj1Ro94oSBM6UOD0+Z9wtybRNeBg=="
-          length="30514930"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.32-from-329.delta"
-          sparkle:deltaFrom="329"
-          sparkle:edSignature="+kpNghUr6HWS7ZSFny2K0p3nRQTHcuIfkLpZJQHCApNb7B0kvHvncGV8dU5iL++x+MaJp3EPFL0Aa+7/sGAjAQ=="
-          length="75353382"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: j8VBgN6xoCA0TT5ruFpvv/Kw8SIN/IqU9DdqKrgKXttrpYgN2232/anANmi7yUAylpSeYGRReEgzCnnZYlKqBA==
-length: 12556
+edSignature: fUKiYJiV/C+SLOuHmRRoDAP27jnVo9WzyPixIVxEmwhsB5PS9QPEPrbQzm3SlIkVPmvYqlPJL/mjlBC9MnMhDQ==
+length: 12014
 -->
