@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-27T00:21:04Z",
+  "generatedAt": "2026-12-29T08:18:51Z",
   "latest": {
-    "version": "2.0.37",
-    "build": 337,
-    "date": "2026-12-27"
+    "version": "2.0.38",
+    "build": 338,
+    "date": "2026-12-29"
   },
   "releases": [
+    {
+      "version": "2.0.38",
+      "build": 338,
+      "date": "2026-12-29",
+      "summary": "New tools for presenting and for your windows, a print job you can follow on the notch, and more to do in Calendar, Timer, Notes and Stocks.",
+      "highlights": [
+        "Tools — draw on the screen with Control-Option-D, hide your desktop icons, dim the windows behind the one you're using, hear selected text read aloud, or show copied text as a QR code",
+        "Calendar, Timer and Notes — events can repeat, last all day and have an alert, up to five more timers run at once, and you can search all your notes",
+        "Files and Now Playing — follow a document on the notch as it prints, add or remove a PDF's password on the Shelf, and hold previous or next to rewind or fast-forward",
+        "Minor fixes and refinements — choose how fast the notch opens on hover in Settings › Behavior, undo Restore Defaults or a timer reset, and changing the volume no longer wipes a message from the notch"
+      ]
+    },
     {
       "version": "2.0.37",
       "build": 337,
