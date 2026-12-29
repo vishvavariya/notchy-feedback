@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.38</title>
+      <sparkle:version>338</sparkle:version>
+      <sparkle:shortVersionString>2.0.38</sparkle:shortVersionString>
+      <description><![CDATA[<p>New tools for presenting and for your windows, a print job you can follow on the notch, and more to do in Calendar, Timer, Notes and Stocks.</p><ul><li>Tools — draw on the screen with Control-Option-D, hide your desktop icons, dim the windows behind the one you&#x27;re using, hear selected text read aloud, or show copied text as a QR code</li><li>Calendar, Timer and Notes — events can repeat, last all day and have an alert, up to five more timers run at once, and you can search all your notes</li><li>Files and Now Playing — follow a document on the notch as it prints, add or remove a PDF&#x27;s password on the Shelf, and hold previous or next to rewind or fast-forward</li><li>Minor fixes and refinements — choose how fast the notch opens on hover in Settings › Behavior, undo Restore Defaults or a timer reset, and changing the volume no longer wipes a message from the notch</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Tue, 29 Dec 2026 08:18:51 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.38.zip"
+        sparkle:edSignature="O/tZb1FsOj4yw6y1kOWKvctQ8oVyojo6J+bkobyzrV1ULDdc//E92Hvi3FsoPPgq00sjL1789J1ro2QIN6tBAw=="
+        length="194278207"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.38-from-337.delta"
+          sparkle:deltaFrom="337"
+          sparkle:edSignature="MAlQNeQ/K+dnlEEWjU0w89ybLKACiPlbjg1n4vXlWG97tneimINVElIcuFmefZDm84+ERB4zCE9e2Hy/lGXrBQ=="
+          length="57587478"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.38-from-336.delta"
+          sparkle:deltaFrom="336"
+          sparkle:edSignature="WqW5o8pixCAMqnfShmidDfDtnQRXr4q8nUZzeMiMfqvCctMAfrLLonH0QDcyAkiuj5HVteK+hkVA2OGQkW2GDQ=="
+          length="57583050"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.38-from-335.delta"
+          sparkle:deltaFrom="335"
+          sparkle:edSignature="33gfkozSQeyTPXTFDaJl8uZhTWg6eLK5nTCu/7cA0IHCw6Scg2D8HQeA6L5zNgKcgE+ZyaGOdcYHypts3V9rBQ=="
+          length="57701978"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.37</title>
       <sparkle:version>337</sparkle:version>
       <sparkle:shortVersionString>2.0.37</sparkle:shortVersionString>
@@ -137,42 +170,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.33</title>
-      <sparkle:version>333</sparkle:version>
-      <sparkle:shortVersionString>2.0.33</sparkle:shortVersionString>
-      <description><![CDATA[<p>The panel opens and closes smoothly again, messages show their text and links, and shortcuts follow your keyboard layout.</p><ul><li>Panel and islands — opening and closing no longer jumps, the panel grows out of the notch with its content in place, and tabs and outlines move together with it</li><li>Messages — text longer than one line shows again, with Join, Maps and Open Link buttons when a message has a link</li><li>Command palette — answers dates and times, such as days since 1 dec or 1h30 + 45m, reads a decimal comma, and keeps clips with Hide Preview private</li><li>Minor fixes and refinements — Cuely asks before it hides Notchy on every display, Show Notch in Settings and the Dock menu brings it back, shortcuts and paste work on Dvorak, AZERTY and QWERTZ, reminders stay when Reminders is slow to answer, and fewer freezes from app icons</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Fri, 25 Dec 2026 19:19:26 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.33.zip"
-        sparkle:edSignature="uQViNbT4IXIpkrVBA/I3inDXQ8gqyc8dni63rwAVS6QslnFLpoLDV+2sPC+hUkzdnf13MA2slGBOY6rVLYnvDw=="
-        length="192520899"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.33-from-332.delta"
-          sparkle:deltaFrom="332"
-          sparkle:edSignature="ItacsonUkkC4XoNrIoDhGvG3Hgn4/hykwxR8HD99ikEdq6t7ZEHwmAAhL6IELSlNH0MGodEr6Dym5SqjYFO4BQ=="
-          length="43048902"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.33-from-331.delta"
-          sparkle:deltaFrom="331"
-          sparkle:edSignature="dlkOl16Jmn3adj595OFOV2LXUdqSSR8Gd0XC6FsWS3C9MUIditWQ9ISAMqDjWkMFhSMK2PpigHzfA6nQ98ivDg=="
-          length="43627094"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.33-from-330.delta"
-          sparkle:deltaFrom="330"
-          sparkle:edSignature="2q8zCQJitMLE1sO8U/VIjcHFty3O3/BKRZ1xK1ZtvdAg6Ob1QP+QA03mTH+xxncDoEAI2cxqArZsvK0dhiuiAg=="
-          length="44111898"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: fUKiYJiV/C+SLOuHmRRoDAP27jnVo9WzyPixIVxEmwhsB5PS9QPEPrbQzm3SlIkVPmvYqlPJL/mjlBC9MnMhDQ==
-length: 12014
+edSignature: RT7YevyFjKmrWbOl32vy3CoVVi9z4lt78yh++wOWfii6PuLtoVrmfgBPscQLqi41YV2LKDbzzdQeTRXm9N3uAQ==
+length: 12045
 -->
