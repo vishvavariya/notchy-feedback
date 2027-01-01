@@ -6,6 +6,39 @@
     <description>Most recent updates to Notchy</description>
     <language>en</language>
     <item>
+      <title>Version 2.0.39</title>
+      <sparkle:version>339</sparkle:version>
+      <sparkle:shortVersionString>2.0.39</sparkle:shortVersionString>
+      <description><![CDATA[<p>The panel closes promptly when you leave it, swipes follow your own tab bar, and you choose what dragging a file off the Shelf does.</p><ul><li>A panel that closes when you leave — clicking a tab no longer keeps it open for seconds after the pointer is gone, and a panel opened from the mini player closes in one smooth move</li><li>Swipe through your own tabs — a swipe, the mouse wheel and the arrow keys step through the tabs in your tab bar and skip the ones you left out of Favorites</li><li>Copy or move files off the Shelf — Dragging Files Out in Settings › Shelf keeps the original in place or takes it with you, and a plain drag no longer makes an alias</li><li>Minor fixes and refinements — media keys control the video when it has taken over from the app you pinned in Now Playing, and slower Macs freeze less when you uninstall, switch apps with Smooth Scrolling on, or open Settings › Terminal</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
+      <pubDate>Fri, 01 Jan 2027 20:29:22 +0000</pubDate>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.39.zip"
+        sparkle:edSignature="wVZQH1JdVC1bEsHetO4g9uFU5LXl2kL5MPwf5bXV1HWNHsFAnLDwRMIw0nUutXI4o0EYhtEKv614y6bHZ+LPBw=="
+        length="194365964"
+        type="application/octet-stream" />
+      <sparkle:deltas>
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.39-from-338.delta"
+          sparkle:deltaFrom="338"
+          sparkle:edSignature="I+rTJpfe7/CNkmf7IoSuevfrt9Nrr8X86+q1M8yvCBktnSCw8QXl6RysazTzVC08J1gdQausaDrqUPnSq2erBQ=="
+          length="44979386"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.39-from-337.delta"
+          sparkle:deltaFrom="337"
+          sparkle:edSignature="LLgQ68moSbn/RS6D+r+uHYg9c60/hR5O/fVJBf3De+2KQLuTRee/Z/MBa8dDM/A4LG8cQ/4FwJ0OafQ13L1AAA=="
+          length="57727538"
+          type="application/octet-stream" />
+        <enclosure
+          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.39-from-336.delta"
+          sparkle:deltaFrom="336"
+          sparkle:edSignature="qjBe+SWd58SfrEtiu5GYja/ut+X7dVh4IkQIZF120/wYMIisma/BfVQUALdt/ONGda8YBBEN2YB+M4/Khlf/BQ=="
+          length="57683586"
+          type="application/octet-stream" />
+      </sparkle:deltas>
+    </item>
+    <item>
       <title>Version 2.0.38</title>
       <sparkle:version>338</sparkle:version>
       <sparkle:shortVersionString>2.0.38</sparkle:shortVersionString>
@@ -137,42 +170,9 @@
           type="application/octet-stream" />
       </sparkle:deltas>
     </item>
-    <item>
-      <title>Version 2.0.34</title>
-      <sparkle:version>334</sparkle:version>
-      <sparkle:shortVersionString>2.0.34</sparkle:shortVersionString>
-      <description><![CDATA[<p>Bring back the gray cards on Home with the new Card Backgrounds setting.</p><ul><li>Card Backgrounds — turn it on in Settings › Home to show a gray background behind each card instead of lines between them</li></ul><p><a href="https://notchy.dev/changelog">All release notes</a></p>]]></description>
-      <pubDate>Fri, 25 Dec 2026 22:04:09 +0000</pubDate>
-      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure
-        url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.34.zip"
-        sparkle:edSignature="2yYMIBRWUssbpogf84uJcP2P63NTTrztkF8QT6rKFZSsvrmogW7AbDYqF1BKUTxHPawQTaLNP/a1MW6Ci9QcDQ=="
-        length="192536967"
-        type="application/octet-stream" />
-      <sparkle:deltas>
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.34-from-333.delta"
-          sparkle:deltaFrom="333"
-          sparkle:edSignature="qdXskBCO2Xh+wt1dcAQZ5pgD9L8NxR6dIQuh888Qu7PmZgntrov7jrwpG+hOo73ZC9jlDp3i5B2a2fgoY2LeAQ=="
-          length="38100450"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.34-from-332.delta"
-          sparkle:deltaFrom="332"
-          sparkle:edSignature="Reo37ip1ZU4g1spg3DZq9HgM68AXCmE/qXdVNWpkLthF5bdUhn5a9ILIIK31BNawlxJVjirTkJGbd7ddvQUDDQ=="
-          length="46737566"
-          type="application/octet-stream" />
-        <enclosure
-          url="https://notchy-updates.variyavishva98.workers.dev/Notchy-2.0.34-from-331.delta"
-          sparkle:deltaFrom="331"
-          sparkle:edSignature="g1FUNaaIdAPMC/lW6/yzhKouYdjqd2SLnereFZ2FUpVPSjPDHffjBJCv4RM3jGgKmUmVhQ29PWmtrTqrs2F6Ag=="
-          length="47334418"
-          type="application/octet-stream" />
-      </sparkle:deltas>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: RT7YevyFjKmrWbOl32vy3CoVVi9z4lt78yh++wOWfii6PuLtoVrmfgBPscQLqi41YV2LKDbzzdQeTRXm9N3uAQ==
-length: 12045
+edSignature: 1BEpDNhHzZ/cVNHEGowyR261i5BjnJ7bLomirEWl23/Pc9sxjvvTD5+jnTZ82CiybotnK/JtD+uLaycGc2FbDA==
+length: 12754
 -->
