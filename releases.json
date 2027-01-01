@@ -1,11 +1,23 @@
 {
-  "generatedAt": "2026-12-29T08:18:51Z",
+  "generatedAt": "2027-01-01T20:29:23Z",
   "latest": {
-    "version": "2.0.38",
-    "build": 338,
-    "date": "2026-12-29"
+    "version": "2.0.39",
+    "build": 339,
+    "date": "2027-01-01"
   },
   "releases": [
+    {
+      "version": "2.0.39",
+      "build": 339,
+      "date": "2027-01-01",
+      "summary": "The panel closes promptly when you leave it, swipes follow your own tab bar, and you choose what dragging a file off the Shelf does.",
+      "highlights": [
+        "A panel that closes when you leave — clicking a tab no longer keeps it open for seconds after the pointer is gone, and a panel opened from the mini player closes in one smooth move",
+        "Swipe through your own tabs — a swipe, the mouse wheel and the arrow keys step through the tabs in your tab bar and skip the ones you left out of Favorites",
+        "Copy or move files off the Shelf — Dragging Files Out in Settings › Shelf keeps the original in place or takes it with you, and a plain drag no longer makes an alias",
+        "Minor fixes and refinements — media keys control the video when it has taken over from the app you pinned in Now Playing, and slower Macs freeze less when you uninstall, switch apps with Smooth Scrolling on, or open Settings › Terminal"
+      ]
+    },
     {
       "version": "2.0.38",
       "build": 338,
